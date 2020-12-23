@@ -21,7 +21,7 @@ pip list   # confirm that the idaes-pse, pyutilib and pyomo are the expected ver
 
 ## Prep for pypi build and push
 ```
-python setup.py sdist bdist_wheel  # create idaes-{dev,pse} package
+python setup.py sdist bdist_wheel  # create idaes-pse package
 # Remove old builds in ./dist/
 twine upload --repository-url https://test.pypi.org/legacy/ dist/*  # Upload to test pypi
 ```
