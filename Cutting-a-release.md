@@ -18,18 +18,18 @@ Creating a new IDAES release is broken down into a few (possibly repeating) step
 
 4. Commit and push those changes to the release branch up to github.
 
-5. **Create the new release in github on the idaes-pse release branch** using the github releases page to create a new tag and release on the new release branch (not master).  Fill in the new tag to create, the name of the release, the release notes, select the "pre-release" checkbox for release candidates then publish.
+5. **Create the new release in github on the idaes-pse release branch** using the github releases page to create a new tag and release on the new release branch (not main).  Fill in the new tag to create, the name of the release, the release notes, select the "pre-release" checkbox for release candidates then publish.
 
 6. Back in your clone of the release branch, `git pull` to bring down the new release tag.  A `git describe --tags --dirty` should show the correct release tag now.  (`python -c "from idaes.ver import __version__ as v; print(v)"` will show an extra `+<hash>` here because we do some insane reading of `.git/HEAD` references).
 
-7. Now on master, if not already done, change the same `idaes/ver.py` to have the dev version of the next release, i.e `1.2.0dev` and push that up to master, since that is now the dev version of the next release. Also, make sure that the changes made to `setup.py` are propagated on master.
+7. Now on main, if not already done, change the same `idaes/ver.py` to have the dev version of the next release, i.e `1.2.0dev` and push that up to main, since that is now the dev version of the next release. Also, make sure that the changes made to `setup.py` are propagated on main.
 
 8. For final (non-release candidate) releases I will also **delete any outdated release candidates** on github - which will NOT remove the tags created but will remove the headings for the old releases.  I do this just to make that page a little cleaner and to avoid confusion with older releases.
 
-9. **Update readthedocs** so that it builds the tags (the new release) that you want it to.  For final releases make sure that RTD's `stable` tag now points to the new final release.  The `latest` tag always should build from master.
+9. **Update readthedocs** so that it builds the tags (the new release) that you want it to.  For final releases make sure that RTD's `stable` tag now points to the new final release.  The `latest` tag always should build from main.
 
 10. Follow the instructions on the [[Creating a PyPi Package|Creating-a-PyPi-Package-for-idaes-pse]] page
 
 11. Build docs in examples-dev repo to be pushed up to examples-pse repo. For more information, refer to the documentation specific to `examples-dev` available at [Cutting a release of `examples-dev`](https://github.com/IDAES/examples-dev/wiki/Cutting-a-release-of-examples-dev).
 
-These steps might need to be repeated if a new release candidate is needed, or the final release differs from the release candidate.  In that case, if a new changes on master need to be brought into the release branch (i.e. new PRs) follow these instructions on how to [[merge specific PRs into release branch from master|Merging-PRs-into-release-branch-from-master]].
+These steps might need to be repeated if a new release candidate is needed, or the final release differs from the release candidate.  In that case, if a new changes on main need to be brought into the release branch (i.e. new PRs) follow these instructions on how to [[merge specific PRs into release branch from main|Merging-PRs-into-release-branch-from-main]].
