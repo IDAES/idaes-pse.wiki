@@ -40,6 +40,6 @@ twine upload dist/*
 ```
 
 ## Update the version "idaes get-examples" will get by default
-Edit [examples-pse/idaes-compatibility.json](https://github.com/IDAES/examples-pse/blob/master/idaes-compatibility.json) directly on master
+Edit [examples-pse/idaes-compatibility.json](https://github.com/IDAES/examples-pse/blob/master/idaes-compatibility.json) directly on the `main` branch.
 
 Adding a new mapping for this new version of idaes-pse and what version of examples-pse it should use.  This might need to wait until a new version of examples-pse is created, but it's better to have a temp mapping there than none for this version of idaes-pse.
