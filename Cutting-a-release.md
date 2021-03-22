@@ -32,4 +32,8 @@ Creating a new IDAES release is broken down into a few (possibly repeating) step
 
 11. Build docs in examples-pse repo. For more information, refer to the documentation specific to `examples-pse` available at [Cutting a release of `examples-pse`](https://github.com/IDAES/examples-pse/wiki/Cutting-a-release-of-examples-pse).
 
+12. Announce the release:
+   - Email to idaes-leadership, idaes-users, idaes-stakeholder lists
+   - Update news page on idaes.org
+
 These steps might need to be repeated if a new release candidate is needed, or the final release differs from the release candidate.  In that case, if a new changes on main need to be brought into the release branch (i.e. new PRs) follow these instructions on how to [[merge specific PRs into release branch from main|Merging-PRs-into-release-branch-from-main]].
