@@ -1,2 +1,6 @@
 This is
-a custom sidabar!
+a custom sidebar!
+
+* [Andrew][andrew]
+
+[home]: https://github.com/idaes/wiki/Andrew
