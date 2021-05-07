@@ -1,5 +1,7 @@
-This is
-a custom sidebar!
+# IDAES Standards
 
-# Stuff
-* [Andrew](https://github.com/idaes/wiki/Andrew)
+* [Naming Conventions](https://idaes-pse.readthedocs.io/en/stable/user_guide/conventions.html#thermophysical-and-transport-properties)
+
+# Reviews
+
+* [2021](https://github.com/IDAES/idaes-pse/wiki/2021-Standards-Review)
