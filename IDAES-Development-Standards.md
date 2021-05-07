@@ -7,3 +7,5 @@ This page is intended to be a central location for linking to all the IDAES deve
 # WIP Standards
 
 # Standards Reviews
+
+- [2021 Standard Review](https://github.com/IDAES/idaes-pse/wiki/2021-Standards-Review)
