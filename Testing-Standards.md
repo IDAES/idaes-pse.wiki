@@ -2,7 +2,7 @@
 
 ## Testing Tools
 
-All IDAES tests are written using `pytest` ([pytest documentation](https://docs.pytest.org/en/))
+All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)).
 
 # Types of Tests
 
