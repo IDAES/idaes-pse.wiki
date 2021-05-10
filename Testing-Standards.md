@@ -6,6 +6,10 @@ All models and tools within the IDAES code base are expected to have accompanyin
 
 All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)).
 
+* Test files should all start with `test_`, and conversely non-test files should avoid having `test` in their names.
+* Test files should contain one or more methods which start with `test_`
+* Tests can also be organized into `classes`, which should start with `Test`.
+
 ## Types of Tests
 
 IDAES test are divided into three categories, which are used for organizing tests into different levels of rigor and complexity (and thus execution time). Lower level tests are are expected to run frequently, and thus need to keep execution time to a minimum to avoid delays, whilst higher level tests are run less frequently and can thus take longer to complete. The three categories used by IDAES are: 
@@ -13,11 +17,32 @@ IDAES test are divided into three categories, which are used for organizing test
 * `unit`: Unit tests are used to test basic functionality and execution of individual parts of the code. Within IDAES, these tests are generally used to test model construction, but not model solutions. These tests should be fast to run (less than 2 seconds), and should not require the use of a solver.
  Unit tests should ideally cover all lines of code within a model with the exception of those requiring a solver to complete (initialization and final solves).
 * `component`: Component tests are used to test model solutions for single example cases in order to check that a model can be solved. These test obviously require the use of a solver, but should still be relatively quick to execute (ideally less than 10 seconds).
-* `integration`: The final level of tests are integration tests, which are used for longer duration verification and validation tests. These tests are used to confirm model accuracy and robustness over a wide range of conditions, and as such can take longer to execute.
+* `integration`: The final level of tests are integration tests, which are used for longer duration verification and validation tests. These tests are used to confirm model accuracy and robustness over a wide range of conditions, and as such can take longer to execute. `integration` tests are also used to execute all examples in the IDAES Examples to ensure that any changes to the core codebase do not break the examples.
 
 ## When and How to Run Tests
 
-Developers
+Developers should run the `unit ` and `component` tests at a minimum before creating a Pull Request in order to avoid test failures on the PR. A PR must pass all tests (including `integration` tests) before it will be merged, thus it is best to identify these early. It is also a good idea to run the `integration` tests unless you are certain your changes will not affect the examples. The IDAES tests can be run from the command line using the following command:
+
+```
+>>> pytest
+```
+
+### Running Specific Tests
+
+Pytest can be used to run tests in a sepcific path or rile using:
+
+```
+>>> pytest PATH
+```
+
+Pytest can also be directed to run tests with specific marks:
+
+```
+>>> pytest -m unit  # Only run tests with the "unit" mark
+>>> pytest -m "not integration"  # Run all tests in PATH that do not have the :integration" mark
+```
+
+
 
 ## Automated Testing
 
@@ -41,6 +66,9 @@ results = solver.solve(sapon)
 assert results.solver.termination_condition == TerminationCondition.optimal
 assert results.solver.status == SolverStatus.ok
 ```
+
+* When testing model solutions, check for as many key variables as possible. Include intermediate variables as well to help narrow down any failures.
+* Also keep in mind solver tolerances when testing results. The default solver tolerance is `1e-6`, so you should you should try to test to a slightly looser tolerance (we often use `1e-5`). Be aware that IPOPTs tolerance is both absolute and relative.
 
 ## Things to Avoid
 
