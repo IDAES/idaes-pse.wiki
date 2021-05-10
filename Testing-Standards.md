@@ -1,12 +1,23 @@
 # Code Testing
 
+All models and tools within the IDAES code base are expected to have accompanying tests, which check for both coding errors and final results.
+
 ## Testing Tools
 
 All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)).
 
-# Types of Tests
+## Types of Tests
 
-## When to Run Tests
+IDAES test are divided into three categories, which are used for organizing tests into different levels of rigor and complexity (and thus execution time). Lower level tests are are expected to run frequently, and thus need to keep execution time to a minimum to avoid delays, whilst higher level tests are run less frequently and can thus take longer to complete. The three categories used by IDAES are: 
+
+* `unit`: Unit tests are used to test basic functionality and execution of individual parts of the code. Within IDAES, these tests are generally used to test model construction, but not model solutions. These tests should be fast to run (less than 2 seconds), and should not require the use of a solver.
+ Unit tests should ideally cover all lines of code within a model with the exception of those requiring a solver to complete (initialization and final solves).
+* `component`: Component tests are used to test model solutions for single example cases in order to check that a model can be solved. These test obviously require the use of a solver, but should still be relatively quick to execute (ideally less than 10 seconds).
+* `integration`: The final level of tests are integration tests, which are used for longer duration verification and validation tests. These tests are used to confirm model accuracy and robustness over a wide range of conditions, and as such can take longer to execute.
+
+## When and How to Run Tests
+
+Developers
 
 # Testing Standards
 
