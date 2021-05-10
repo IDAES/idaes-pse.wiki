@@ -27,11 +27,20 @@ IDAES Also used automated testing via GitHub Actions to run the test suite on al
 
 # How to Write Good Tests
 
+Writing tests is something of an art form, and it takes a while to learn what should be tested and how best to acheive this. Below are some suggestions compiled from the experience of the IDAES developers.
+
 ## Things to Include
 
 * All tests should include a `pytest.mark` to indicate the type of test.
 * Tests should be written that execute all branches in conditional statements, and should check to make sure the correct branch was taken.
 * Any `Exceptions` raised by the code should be tested. You can use `pytest.raises(ExceptionType, matches=str)` to check that the correct type of `Exception` was raised and that the message matches the expected string.
+* When testing model solution, always begin by checking that the solver returned an optimal solution.
+
+```
+results = solver.solve(sapon)
+assert results.solver.termination_condition == TerminationCondition.optimal
+assert results.solver.status == SolverStatus.ok
+```
 
 ## Things to Avoid
 
