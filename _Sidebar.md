@@ -6,4 +6,7 @@
 
 * [2021](https://github.com/IDAES/idaes-pse/wiki/2021-Standards-Review)
 
-# Software Releases
+# Software Engineering
+
+* [Cutting a Release](https://github.com/IDAES/idaes-pse/wiki/Cutting-a-release)
+* [Creating PyPi packages](https://github.com/IDAES/idaes-pse/wiki/Creating-a-PyPi-Package-for-idaes-pse)
