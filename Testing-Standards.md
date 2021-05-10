@@ -19,6 +19,10 @@ IDAES test are divided into three categories, which are used for organizing test
 
 Developers
 
+## Automated Testing
+
+IDAES Also used automated testing via GitHub Actions to run the test suite on all Pull Requests to the main repository, as well as to run regularly scheduled tests of the current code.
+
 # Testing Standards
 
 # How to Write Good Tests
