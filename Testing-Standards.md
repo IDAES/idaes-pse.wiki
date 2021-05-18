@@ -63,7 +63,7 @@ Writing tests is something of an art form, and it takes a while to learn what sh
 * When testing model solution, always begin by checking that the solver returned an optimal solution.
 
 ```
-results = solver.solve(sapon)
+results = solver.solve(model)
 assert results.solver.termination_condition == TerminationCondition.optimal
 assert results.solver.status == SolverStatus.ok
 ```
