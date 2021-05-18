@@ -51,9 +51,59 @@ IDAES Also used automated testing via GitHub Actions to run the test suite on al
 
 # Testing Standards
 
+## Test Coverage
+
+A starting point for determining quality of testing in a repository is to look at the percentage of the lines of code in the project that are executed during test runs, and which lines are missed. A number of automated tools are available to do this, and IDAES uses [CodeCov](https://about.codecov.io/) for this purpose, which is integrated in to the Continuous Integration environment and reported for all Pull Requests. CodeCov provides a number of different reports which can be used to examine test coverage across the project and identify areas of low coverage for improvement.
+
+80% test coverage is generally accepted as a good goal to aim for, and IDAES aims to meet this as a minimum standard for test coverage. In order to meet this target, the following requirements are placed on Pull Requests to ensure test coverage is constantly increasing:
+
+* A Pull Request may not cause the overall test coverage to decrease, and
+* The test coverage on the changed code (diff coverage) must be equal to or greater than that of the overall test coverage.
+
+However, there are limitations to relying on test coverage as the sole metric for testing, as coverage only checks to see which lines of code were executed during testing, and cannot does not consider quality of the tests. Further, it is often necessary to test the same line of code multiple times for different user inputs (.e.g. testing for cases where a user passes a `string` when a `float` was expected) which is not easily quantified. This is especially true for process models, where the same model needs to be tested under a wide range of conditions to be accepted as validated. Thus, code coverage should only be considered as an initial, lower bound on testing.
+
+## Testing Guidelines
+
+### Unit Tests
+
+Unit tests are the hardest tests to write, as they primarily focus on testing aspects of the current model or tool only - that is they do not test integration with other models or tools. This is especially challenging for testing of Unit Models, as they inherently depend upon property packages and control volumes to provide critical information and infrastructure. To help with this, IDAES provides some testing utilities ([Testing Utility Functions](https://github.com/IDAES/idaes-pse/blob/main/idaes/core/util/testing.py)) that include minimal property and reaction packages for testing purposes, which allows testing to focus on the Unit Model alone.
+
+Unit tests should:
+
+* Only focus on code in the module being tested. Code in other necessary modules should be tested separately in tests for those modules; i.e. every module should have its own set of unit tests, and tests for multiple modules should not be combined.
+* Must not involve a solver, and thus cannot test model initialization or results (this is the purpose of `component` tests).
+* Aim to cover as much of the code as possible (subject to limitations on testing of initialization routines).
+* Confirm model is constructed as expected; i.e. test for the presence, type and shape (indexing sets) of expected model components.
+* Test all possible `if/else` branches, and ideally all combinations of `if/else` branches.
+* Test for all `Exceptions` that can be raised by the code.
+
+### Component Tests
+
+Component tests are used to test integration of models and tools for a set of well defined test cases for which it is known the model can be solved. By necessity, this often involves integration of multiple models (e.g. Unit Models with property packages). Component tests are also the point where initialization routines and solutions can be tested, and thus can (but do not need to) involve the use of a solver.
+
+Component tests should:
+
+* Aim to cover all lines of code not covered by `unit` tests; i.e. all initialization routines and other code that requires a solver.
+* Include a test case for all possible model configurations (i.e. for every `if/else` option available during model construction).
+* Test model results/outputs against expected values to a sufficient tolerance (generally 1-2 orders of magnitude greater than solver tolerance).
+* Test values for as many key variables as possible (not just inputs and outputs).
+* Test involving solvers should always confirm convergence before checking results.
+* Confirm conservation of mass and energy (and momentum if applicable).
+
+### Integration Tests
+
+Integration tests should:
+
+* Test model performance over as wide a range of conditions and configurations as possible.
+* Compare model results/outputs with literature data, including source information (i.e. references).
+* Commercial modeling tools should not be used as sources of testing data. Many of these have licensing clauses that prohibit their use for benchmarking and testing of other tools.
+* Results/output should be tested to accuracy of literature data. More accurate data is always preferred where possible.
+* Should always confirm solver convergence before testing results.
+* Should include tests for model robustness and reliability (TBD).
+
 # How to Write Good Tests
 
-Writing tests is something of an art form, and it takes a while to learn what should be tested and how best to acheive this. Below are some suggestions compiled from the experience of the IDAES developers.
+Writing tests is something of an art form, and it takes a while to learn what should be tested and how best to achieve this. Below are some suggestions compiled from the experience of the IDAES developers.
 
 ## Things to Include
 
