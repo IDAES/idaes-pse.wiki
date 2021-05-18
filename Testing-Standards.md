@@ -4,11 +4,12 @@ All models and tools within the IDAES code base are expected to have accompanyin
 
 ## Testing Tools
 
-All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)).
+All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)). `pytest` automatically identifies test modules, classes and methods, thus the following guidelines should be followed when creating tests:
 
-* Test files should all start with `test_`, and conversely non-test files should avoid having `test` in their names.
-* Test files should contain one or more methods which start with `test_`
-* Tests can also be organized into `classes`, which should start with `Test`.
+* Test modules should be contained in a folder named `tests`, generally as a sub-folder of the code being tests.
+* Test files must start with `test_`, and conversely non-test files should avoid having `test` in their names.
+* Test files must contain one or more methods which start with `test_`
+* Tests can also be organized into `classes`, which must start with `Test`.
 
 ## Types of Tests
 
@@ -29,7 +30,7 @@ Developers should run the `unit ` and `component` tests at a minimum before crea
 
 ### Running Specific Tests
 
-Pytest can be used to run tests in a sepcific path or rile using:
+Pytest can be used to run tests in a specific path or file using:
 
 ```
 >>> pytest PATH
@@ -39,10 +40,8 @@ Pytest can also be directed to run tests with specific marks:
 
 ```
 >>> pytest -m unit  # Only run tests with the "unit" mark
->>> pytest -m "not integration"  # Run all tests in PATH that do not have the :integration" mark
+>>> pytest -m "not integration"  # Run all tests in PATH that do not have the "integration" mark
 ```
-
-
 
 ## Automated Testing
 
