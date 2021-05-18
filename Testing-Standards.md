@@ -6,7 +6,7 @@ All models and tools within the IDAES code base are expected to have accompanyin
 
 All IDAES tests are written using `pytest` ([pytest documentation](https://readthedocs.org/projects/pytest/)). `pytest` automatically identifies test modules, classes and methods, thus the following guidelines should be followed when creating tests:
 
-* Test modules should be contained in a folder named `tests`, generally as a sub-folder of the code being tests.
+* Test modules should be contained in a folder named `tests`, generally as a sub-folder of the code being tested.
 * Test files must start with `test_`, and conversely non-test files should avoid having `test` in their names.
 * Test files must contain one or more methods which start with `test_`
 * Tests can also be organized into `classes`, which must start with `Test`.
@@ -19,6 +19,8 @@ IDAES test are divided into three categories, which are used for organizing test
  Unit tests should ideally cover all lines of code within a model with the exception of those requiring a solver to complete (initialization and final solves).
 * `component`: Component tests are used to test model solutions for single example cases in order to check that a model can be solved. These test obviously require the use of a solver, but should still be relatively quick to execute (ideally less than 10 seconds).
 * `integration`: The final level of tests are integration tests, which are used for longer duration verification and validation tests. These tests are used to confirm model accuracy and robustness over a wide range of conditions, and as such can take longer to execute. `integration` tests are also used to execute all examples in the IDAES Examples to ensure that any changes to the core codebase do not break the examples.
+
+As a general rule, any tool or module should have a set of `unit` and `component` tests that exercise and solve all possible options/combinations for a single (generally simple) test case to confirm that the code works as expected and can be solved. Each model or tool should also have a more extensive suit of `integration` tests which test and verify the accuracy and robustness of the model/tool over as wide a range of conditions as possible.
 
 ## When and How to Run Tests
 
