@@ -20,7 +20,7 @@ IDAES test are divided into three categories, which are used for organizing test
 * `component`: Component tests are used to test model solutions for single example cases in order to check that a model can be solved. These test obviously require the use of a solver, but should still be relatively quick to execute (ideally less than 10 seconds).
 * `integration`: The final level of tests are integration tests, which are used for longer duration verification and validation tests. These tests are used to confirm model accuracy and robustness over a wide range of conditions, and as such can take longer to execute. `integration` tests are also used to execute all examples in the IDAES Examples to ensure that any changes to the core codebase do not break the examples.
 
-As a general rule, any tool or module should have a set of `unit` and `component` tests that exercise and solve all possible options/combinations for a single (generally simple) test case to confirm that the code works as expected and can be solved. Each model or tool should also have a more extensive suit of `integration` tests which test and verify the accuracy and robustness of the model/tool over as wide a range of conditions as possible.
+As a general rule, any tool or module should have a set of `unit` and `component` tests that exercise and solve all possible options/combinations for a single (generally simple) test case to confirm that the code works as expected and can be solved. Each model or tool should also have a more extensive suite of `integration` tests which test and verify the accuracy and robustness of the model/tool over as wide a range of conditions as possible.
 
 ## When and How to Run Tests
 
