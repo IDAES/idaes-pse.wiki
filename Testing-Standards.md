@@ -77,6 +77,8 @@ Unit tests should:
 * Test all possible `if/else` branches, and ideally all combinations of `if/else` branches.
 * Test for all `Exceptions` that can be raised by the code.
 
+Unit tests should not include tests of unit consistency, as these are computationally expensive; unit consistency is tested as part of the `component` tests.
+
 ### Component Tests
 
 Component tests are used to test integration of models and tools for a set of well defined test cases for which it is known the model can be solved. By necessity, this often involves integration of multiple models (e.g. Unit Models with property packages). Component tests are also the point where initialization routines and solutions can be tested, and thus can (but do not need to) involve the use of a solver.
@@ -84,6 +86,7 @@ Component tests are used to test integration of models and tools for a set of we
 Component tests should:
 
 * Aim to cover all lines of code not covered by `unit` tests; i.e. all initialization routines and other code that requires a solver.
+* Test for consistent units of measurement. Asserting unit consistency is expensive, hence why these are not included in `unit` tests.
 * Include a test case for all possible model configurations (i.e. for every `if/else` option available during model construction).
 * Test model results/outputs against expected values to a sufficient tolerance (generally 1-2 orders of magnitude greater than solver tolerance).
 * Test values for as many key variables as possible (not just inputs and outputs).
