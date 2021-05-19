@@ -22,35 +22,6 @@ IDAES test are divided into three categories, which are used for organizing test
 
 As a general rule, any tool or module should have a set of `unit` and `component` tests that exercise and solve all possible options/combinations for a single (generally simple) test case to confirm that the code works as expected and can be solved. Each model or tool should also have a more extensive suite of `integration` tests which test and verify the accuracy and robustness of the model/tool over as wide a range of conditions as possible.
 
-## When and How to Run Tests
-
-Developers should run the `unit ` and `component` tests at a minimum before creating a Pull Request in order to avoid test failures on the PR. A PR must pass all tests (including `integration` tests) before it will be merged, thus it is best to identify these early. It is also a good idea to run the `integration` tests unless you are certain your changes will not affect the examples. The IDAES tests can be run from the command line using the following command:
-
-```
->>> pytest
-```
-
-### Running Specific Tests
-
-Pytest can be used to run tests in a specific path or file using:
-
-```
->>> pytest PATH
-```
-
-Pytest can also be directed to run tests with specific marks:
-
-```
->>> pytest -m unit  # Only run tests with the "unit" mark
->>> pytest -m "not integration"  # Run all tests in PATH that do not have the "integration" mark
-```
-
-## Automated Testing
-
-IDAES Also used automated testing via GitHub Actions to run the test suite on all Pull Requests to the main repository, as well as to run regularly scheduled tests of the current code.
-
-# Testing Standards
-
 ## Test Coverage
 
 A starting point for determining quality of testing in a repository is to look at the percentage of the lines of code in the project that are executed during test runs, and which lines are missed. A number of automated tools are available to do this, and IDAES uses [CodeCov](https://about.codecov.io/) for this purpose, which is integrated in to the Continuous Integration environment and reported for all Pull Requests. CodeCov provides a number of different reports which can be used to examine test coverage across the project and identify areas of low coverage for improvement.
@@ -95,6 +66,8 @@ Component tests should:
 
 ### Integration Tests
 
+Integration tests are used for longer running verification and validation testing. These types of tests are critical for ensuring user confidence in the tools, and also to ensure that the tools and models are robust across a wide range of different models forms and conditions. As such, more `integration` tests are always better (if integration testing takes tool long, we will look at running these automatically overnight or on weekends, rather than limiting the number of tests we run).
+
 Integration tests should:
 
 * Test model performance over as wide a range of conditions and configurations as possible.
@@ -103,6 +76,33 @@ Integration tests should:
 * Results/output should be tested to accuracy of literature data. More accurate data is always preferred where possible.
 * Should always confirm solver convergence before testing results.
 * Should include tests for model robustness and reliability (TBD).
+
+## When and How to Run Tests
+
+Developers should run the `unit ` and `component` tests at a minimum before creating a Pull Request in order to avoid test failures on the PR. A PR must pass all tests (including `integration` tests) before it will be merged, thus it is best to identify these early. It is also a good idea to run the `integration` tests unless you are certain your changes will not affect the examples - these take a long time to run however, so be judicious when running them. The IDAES tests can be run from a Python command line using the following:
+
+```
+>>> pytest
+```
+
+### Running Specific Tests
+
+Pytest can be used to run tests in a specific path or file using:
+
+```
+>>> pytest PATH
+```
+
+Pytest can also be directed to run tests with specific marks:
+
+```
+>>> pytest -m unit  # Only run tests with the "unit" mark
+>>> pytest -m "not integration"  # Run all tests in PATH that do not have the "integration" mark
+```
+
+## Automated Testing
+
+IDAES Also used automated testing via GitHub Actions to run the test suite on all Pull Requests to the main repository, as well as to run regularly scheduled tests of the current code.
 
 # How to Write Good Tests
 
