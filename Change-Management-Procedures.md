@@ -12,6 +12,8 @@ All significant changes to the IDAES Codebase need to go through an RFC process 
 * New tools and features (new models using existing APIs and tools do not need an RFC)
 * Code restructuring (including documentation and examples)
 
+PRs that meet any of the above criteria should be rejected unless they are linked to an existing, approved RFC.
+
 ## The RFC process needs to consider:
 
 * Impacts of the proposed change, especially anything that would break existing APIs and workflows.
