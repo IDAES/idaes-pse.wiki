@@ -32,6 +32,8 @@ Note that if this is a release candidate, you'll need specify that in the packag
 pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple idaes-pse
 python -c "import idaes; print(idaes.__version__)"
 idaes --version
+idaes get-extensions   # Confirm it is getting the correct version and for the correct OS
+idaes get-examples     # Confirm it is getting the correct version and writing into the current dir
 ```
 
 ## Push the package to the non-test (real) PyPi
