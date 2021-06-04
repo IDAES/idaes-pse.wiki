@@ -16,7 +16,7 @@ cd idaes-pse
 git checkout 1.4_rel  # Get onto the appropriate branch for the given release
 git clean -dfx  # If using an existing repo clone
 pip install .   # build and install idaes-pse in-place (no -e, or -r requirements.txt or setup.py)
-pip list   # confirm that the idaes-pse, pyutilib and pyomo are the expected versions
+pip list   # confirm that idaes-pse and pyomo are the expected versions
 ```
 
 ## Prep for pypi build and push
