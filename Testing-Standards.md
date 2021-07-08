@@ -23,6 +23,7 @@ Writing good tests first starts with writing good code. A single large method or
 
 ### Things to Include
 
+* Tests should **always** contain an `assert` statement (or equivalent). It is easy to write a test that executes the code, but unless you add checks for specific behaviors all the test will tell you is if there are any `Exceptions` during execution.
 * All tests should include a `pytest.mark` to indicate the type of test.
 * Tests should be written that execute all branches in conditional statements, and should check to make sure the correct branch was taken.
 * Testing for failures is often as important as testing for success.
@@ -42,5 +43,4 @@ assert results.solver.status == SolverStatus.ok
 
 ### Things to Avoid
 
-* Tests should always contain an `assert` statement (or equivalent). It is easy to write a test that executes the code, but unless you add checks for specific behaviors all the test will tell you is if there are any `Exceptions` during execution.
 * Single, monolithic tests give less information than multiple smaller tests. A test stops at the first failure, so any subsequent failures will not be revealed until after the first problem has been resolved. Similarly, smaller tests make it easier to track down the exact cause of the failure, as there are fewer changes to keep track of.
