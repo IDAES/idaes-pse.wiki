@@ -6,6 +6,8 @@
 * [Thermophysical Constants](https://github.com/IDAES/idaes-pse/wiki/IDAES-Constants-Module)
 * [Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards)
 
+    * [Running Test and Continuous Integration](https://github.com/IDAES/idaes-pse/wiki/Running-Tests-and-Continuous-Integration)
+
 ## Standards Reviews
 
 * [2021](https://github.com/IDAES/idaes-pse/wiki/2021-Standards-Review)
