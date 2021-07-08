@@ -44,3 +44,53 @@ assert results.solver.status == SolverStatus.ok
 ### Things to Avoid
 
 * Single, monolithic tests give less information than multiple smaller tests. A test stops at the first failure, so any subsequent failures will not be revealed until after the first problem has been resolved. Similarly, smaller tests make it easier to track down the exact cause of the failure, as there are fewer changes to keep track of.
+
+## Tutorial
+
+This section has a quick and dirty tutorial to get you started. Please do *not* commit anything you do here to a pull request.
+The `<edit>` mark means, naturally, to use an editor of your choice to edit the file.
+For this tutorial it is assumed your home directory is the root of the idaes-pse source code.
+
+1) For this purpose make a module called "my_favorite.py" that lives under "idaes/things":
+```
+mkdir idaes/things
+touch idaes/things/__init__.py  # i.e. make an empty file with this name
+<edit> idaes/things/my_favorite.py
+```
+2) Put something to test in the module
+```
+def raindrops():
+    return "on kittens"
+
+def whiskers():
+    return "on kittens"
+```
+
+3) Make an "idaes/things/tests" directory and add a test module there
+```
+mkdir idaes/things/tests
+touch idaes/things/tests/__init__.py
+<edit> idaes/things/tests/test_my_favorite.py
+```
+
+4) Put the following in the test module "test_my_favorite.py":
+```
+import pytest
+from idaes.things import my_favorite
+
+@pytest.mark.unit
+def test_raindrops():
+    assert my_favorite.raindrops() == "on roses"
+
+@pytest.mark.unit
+def test_whiskers():
+    assert my_favorite.whiskers() == "on kittens"
+```
+
+5) Run the test module (just this one) with pytest: `pytest idaes/things/tests/test_my_favorite.py`
+
+6) You should see a failure. Now "fix" the module so the `raindrops()` function returns the expected value and re-run.
+
+Congratulations, you've written your first unit tests!
+
+
