@@ -7,6 +7,7 @@
 * [Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards)
 
     * [Running Tests and CI](https://github.com/IDAES/idaes-pse/wiki/Running-Tests-and-Continuous-Integration)
+    * [Model Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Model-Testing-Standards)
 
 ## Standards Reviews
 
