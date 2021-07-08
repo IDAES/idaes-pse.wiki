@@ -5,7 +5,6 @@
 * [Naming Conventions](https://idaes-pse.readthedocs.io/en/stable/user_guide/conventions.html#thermophysical-and-transport-properties)
 * [Thermophysical Constants](https://github.com/IDAES/idaes-pse/wiki/IDAES-Constants-Module)
 * [Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards)
-
     * [Running Tests and CI](https://github.com/IDAES/idaes-pse/wiki/Running-Tests-and-Continuous-Integration)
     * [General Testing Standards](https://github.com/IDAES/idaes-pse/wiki/General-Testing-Standards)
     * [Model Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Model-Testing-Standards)
