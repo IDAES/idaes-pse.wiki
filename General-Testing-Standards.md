@@ -3,15 +3,34 @@ All IDAES tests should be written using the `pytest` framework ([documentation](
 
 # Test Naming and Organization
 
-Every subpackage (i.e. folder) in the IDAES project should have an associated `tests` sub-folder which contains tests associated with the code in that subpackage/folder.
+Every subpackage (i.e. folder) in the IDAES project should have an associated "tests" sub-folder which contains tests associated with the code in that subpackage/folder.
 
-For each module, e.g. `idaes.<subpackage>.<module>` (which would be in the file `idaes/subpackage/module.py`), there should be a corresponding test file `idaes.<subpackage>.tests.test_<module>` (which would be in the file `idaes/subpackage/tests.test_module.py`). Modules with larger numbers of test may wish to add additional test files, which should have names which follow the format `idaes.<subpackage>.tests.test_<module>_<descriptor>` .
+For each module, e.g. `idaes.<subpackage>.<module>` (which would be in the file "idaes/subpackage/module.py"), there should be a corresponding test file `idaes.<subpackage>.tests.test_<module>` (which would be in the file "idaes/subpackage/tests.test_module.py"). Modules with larger numbers of test may wish to add additional test files, which should have names which follow the format `idaes.<subpackage>.tests.test_<module>_<descriptor>`.
 
 For classes inside the modules, transform the class name by putting underscores between lowercase and capital letters, then make it all lowercase (e.g. `MyClassName` becomes `my_class_name`) and name the test for that class `test_<transformed_name>()` (e.g. `test_my_class_name()`). If you have method specific tests, add the method name (which should already be lowercase with underscores) after the class name, e.g. `test_my_class_name_my_method()`.
 
+> **Exception**: For modules that have only one class, the class name can be omitted from the
+> prefix of the tests. So, if you have a module which has all its functionality in the class "TimeAndRelativeDimensionsInSpace", you can
+> name your tests simply `test_<thing>` rather than `test_time_and_relative_dimensions_in_space_<thing>`.
+
 For functions inside modules, use the function name as the test function name, with `test_` prepended, e.g., `test_my_function()`.
 
-Test developers are also encouraged to make use of `TestClasses` to organize tests within their test files, such as to group all the tests associated with a specific class within a module, or a specific case study being tested.
+Test developers may also want to make use of `TestClasses` to organize tests within their test files, such as to group all the tests associated with a specific class within a module, or a specific case study being tested.
+
+## Example
+
+Module `idaes.core.control_volume0d` has all its functionality in the class `ControlVolume0DBlockData`. According to the exception mentioned above, the class name is left out of the name of the test. Therefore a test of the `ControlVolume0DBlockData.add_state_blocks()` method is:
+```
+@pytest.mark.unit
+def test_add_state_blocks():
+   # test body
+```
+A more specific test of the same method, with the parameter "has_phase_equilibrium" set to True is:
+```
+@pytest.mark.unit
+def test_add_state_blocks_has_phase_equilibrium():
+   # test body
+```
 
 # Test Discoverability
 
