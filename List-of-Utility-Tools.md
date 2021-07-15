@@ -17,6 +17,14 @@ This list is intended to be a starting point for documenting useful supporting t
         * fix_vars_unindexed_by - fix all Vars which are not indexed by given Set
         * get_location_of_coordinate_set - For a SetProduct and some 1-dimensional coordinate set of that SetProduct, returns the location of an index of the coordinate set within the index of the setproduct.
         * get_index_of_set- For some data object of an indexed component, gets the value of the index corresponding to given 1-dimensional Pyomo set.
+        * get_implicit_index_of_set(comp, wrt) - For some data object contained (at some level of the hierarchy) in a block indexed by wrt, returns the index corresponding to wrt in that block.
+        * get_derivatives_at(b, time, pts) - Finds derivatives with respect to time at points specified. No distinction made for multiple derivatives or mixed partials.
+        * path_from_block(comp, blk, include_comp=False) - Returns a list of tuples with (local_name, index) pairs required to locate comp from blk
+        * find_comp_in_block(tgt_block, src_block, src_comp, allow_miss=False) - This function finds a component in a source block, then uses the same local names and indices to try to find a corresponding component in a target block. This is used when we would like to verify that a component of the same name exists in the target block, as in model predictive control where certain variables must be correlated between plant and controller model.
+        * find_comp_in_block_at_time(tgt_block, src_block, src_comp, time, t0, allow_miss=False) - This function finds a component in a source block, then uses the same local names and indices to try to find a corresponding component in a target block, with the exception of time index in the target component, which is replaced by a specified time point. This is used for validation of a component by its name in the case where blocks may differ by at most time indices, for example validating a steady-state model or a model with a different time discretization.
+        * copy_non_time_indexed_values(fs_tgt, fs_src, copy_fixed=True, outlvl=idaeslog.NOTSET) - Function to set the values of all variables that are not (implicitly or explicitly) indexed by time to their values in a different flowsheet.
+        * copy_values_at_time(fs_tgt, fs_src, t_target, t_source, 
+        copy_fixed=True, outlvl=idaeslog.NOTSET) - Function to set the values of all (explicitly or implicitly) time-indexed variables in a flowsheet to similar values (with the same name) but at different points in time and (potentially) in different flowsheets.
 
 # Proteus/Lib / NAWI-AML
 
