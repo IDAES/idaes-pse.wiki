@@ -25,6 +25,27 @@ This list is intended to be a starting point for documenting useful supporting t
         * copy_non_time_indexed_values(fs_tgt, fs_src, copy_fixed=True, outlvl=idaeslog.NOTSET) - Function to set the values of all variables that are not (implicitly or explicitly) indexed by time to their values in a different flowsheet.
         * copy_values_at_time(fs_tgt, fs_src, t_target, t_source, 
         copy_fixed=True, outlvl=idaeslog.NOTSET) - Function to set the values of all (explicitly or implicitly) time-indexed variables in a flowsheet to similar values (with the same name) but at different points in time and (potentially) in different flowsheets.
+    * exceptions - IDAES custom Exception types
+    * expr_doc - Tools for documenting Expressions (?). Converts Pyomo Expression objects to sympy representations.
+    * homotopy - IPOPT-based homotopy solver for Pyomo models
+    * initialization - common methods for initializing IDAES models
+        * fix_state_vars - iterate over a Port and fix all members. Return a map of what members were fixed.
+        * revert_state_vars - Take a map of members of a Port and unfix those that were fixed.
+        * propagate_state(stream, direction="forward") - This method propagates values between Ports along Arcs. Values can be propagated in either direction using the direction argument.
+        * solve_indexed_block - Work around to allow IndexedBlocks to be sent to a solver.
+        * initialize_by_time_element(fs, time, **kwargs) - Function to initialize Flowsheet fs element-by-element along ContinuousSet time. Assumes sufficient initialization/correct degrees of freedom such that the first finite element can be solved immediately and each subsequent finite element can be solved by fixing differential and derivative variables at the initial time point of that finite element.
+    * math - implementations of smooth approximations for `abs`, `min`, `max`, `sqrt` and `log` functions for use in Pyomo models
+    * misc - miscellaneous utility functions from IDAES
+        * get_solver - wrapper to return solver objects with ability to define defaults
+        * add_object_reference - method to work around Pyomo's single-owner limitation. `References` are generally preferred, but this method is necessary when dealing with scalar components as a `Reference` always has an index.
+        * extract_data
+        * TagReference
+        * svg_tag
+        * copy_port_values - **appears to duplicate `initialization.propagate_state`**
+        * set_params_from_config - method to lookup ConfigBlock for parameter values, with unit conversion. **Some aspects of this maybe obsolete with updates to how Pyomo handles units.**
+        * VarLikeExpression - extension of Pyomo `Expression` object which adds Exception messages for common activities on `Vars`. This is intended for specialized use in outlet Ports where we sometime use `Expressions` instead of `Vars` and uses might not be aware of this.
+    * model_diagnostics - tools for debugging and assessing potential points of failure in a model
+        * DegeneracyHunter
 
 # Proteus/Lib / NAWI-AML
 
