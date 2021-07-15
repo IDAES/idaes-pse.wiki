@@ -17,3 +17,7 @@
 
 * [Cutting a Release](https://github.com/IDAES/idaes-pse/wiki/Cutting-a-release)
 * [Creating PyPi packages](https://github.com/IDAES/idaes-pse/wiki/Creating-a-PyPi-Package-for-idaes-pse)
+
+# Other
+
+* [Utility Tools](https://github.com/IDAES/idaes-pse/wiki/List-of-Utility-Tools)
