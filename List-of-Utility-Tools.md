@@ -84,6 +84,10 @@ This list is intended to be a starting point for documenting useful supporting t
 
 # Proteus/Lib / NAWI-AML
 
+* parameter_sweep - tool for doing parameter sweeps on IDAES/Pyomo models (essentially sensitivity studies?)
+    * supports mpi4py (parallelization)
+    * likely duplicates features available in parmest, and other Python tools
+
 # DISPATCHES
 
 # Other Useful Tools
