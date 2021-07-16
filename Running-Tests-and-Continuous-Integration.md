@@ -32,4 +32,4 @@ Developers are also encouraged to run tests of the code they are working on more
 
 IDAES uses automated testing via GitHub Actions to run the test suite on all Pull Requests to the main repository, as well as to run regularly scheduled tests of the current code.
 
-Details on the CI approach to come.
+A document describing the IDAES check suite in the context of Continuous Integration is available [here](https://github.com/IDAES/idaes-pse/wiki/IDAES-Check-Suite).
