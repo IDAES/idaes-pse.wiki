@@ -82,7 +82,7 @@ This list is intended to be a starting point for documenting useful supporting t
 * ui
     * flowsheet.py - I see a FlowsheetSerializer function here. Should check for overlap with model serializer in utils.
 
-# Proteus/Lib / NAWI-AML
+# ProteusLib / NAWI-AML
 
 * parameter_sweep - tool for doing parameter sweeps on IDAES/Pyomo models (essentially sensitivity studies?)
     * supports mpi4py (parallelization)
