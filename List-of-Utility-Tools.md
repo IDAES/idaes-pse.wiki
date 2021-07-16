@@ -4,9 +4,37 @@ This list is intended to be a starting point for documenting useful supporting t
 
 # IDAES
 
+## General Comments
 
-* convergence
+* `apps` and `surrogates` packages are targeted for overhauls when resources are available. `surrogates` will hopefully be improved later this year.
+* documentation of many of these tools is non-existent
+* Tools are poorly organized, making it hard to find things. E.g. there are multiple modules for plotting related functions which are spread across multiple modules.
+    * Suggest a series of subfolders to organize tools based on use
+        * tools to manipulate models
+        * tools to analyze model structure
+        * tools to work with model results (plotting, save/load, other UI)
+* There appears to be some duplication of tools even within IDAES alone
+
+## Tools
+
+* apps
+    * capresse - tools for NMPC
+        * categorize - categorize Vars in differential and algebraic -**This looks like it could go in model statistics**
+        * controller - check for overlap with IDAES PID block
+        * dynamic_block - how does this differ from standard IDAES blocks? Should it inherit from PrcoessBase?
+        * rolling - tools for rolling horizon models
+        * util - is naything here more general than just Capresse?
+    * ddm_learning - **why is this still here?** DDM learning tools have their own package now
+    * matopt - tools for materials optimization. Somewhat orphaned from rest of project?
+    * uq - tools for uncertainty propagation and quantification
+        * sens - tools for calcuating model sensitivity using sipopt and/or kaug
+* commands - command line tools for IDAES
+    * convergence
+    * get_extensions
+    * get_examples
+* convergence - application of convergence tool
 * core/util
+    * convergence - base methods for convergence tool
     * config - validation methods for `ConfigDicts`
     * constants - class containing definitions of common physical constants with units
     * dyn_utils - tools for working with time indexed IDAES models
@@ -46,6 +74,24 @@ This list is intended to be a starting point for documenting useful supporting t
         * VarLikeExpression - extension of Pyomo `Expression` object which adds Exception messages for common activities on `Vars`. This is intended for specialized use in outlet Ports where we sometime use `Expressions` instead of `Vars` and uses might not be aware of this.
     * model_diagnostics - tools for debugging and assessing potential points of failure in a model
         * DegeneracyHunter
+    * model_serializer - save and load models from json
+    * model_statistics - functions for counting number of variables, constraints and blocks on a model with various sub-categories
+    * phase_equilibrium - tool for developing Txy plots
+    * plot - tools for plotting dynamic results
+    * scaling - tools for scaling models
+    * tables - tools for generating stream tables
+    * testing - tools to assist with writing tests for IDAES models
+    * unit_costing - tools for developing costing models of equipment **I think this should really be an IDAES sub-package in its own right**
+* dmf - IDAES DMF tools
+* surrogates
+    * helmet
+        * DataManipulation
+        * GAMSDataWrite, GAMSWrite - how do these differ from the Pyomo GAMS writer?
+        * Plotting
+    * pysmo - **I see `FeatureScaling` classes in a number of places**. Could this be made common?
+        * sampling - sampling tools. **This looks like a good candidate for generalisation**
+* ui
+    * flowsheet.py - I see a FlowsheetSerializer function here. Should check for overlap with model serializer in utils.
 
 # Proteus/Lib / NAWI-AML
 
