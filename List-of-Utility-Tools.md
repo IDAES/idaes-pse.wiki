@@ -17,17 +17,20 @@ This list is intended to be a starting point for documenting useful supporting t
 
 ## Tools
 
-* apps
-    * capresse - tools for NMPC
-        * categorize - categorize Vars in differential and algebraic -**This looks like it could go in model statistics**
-        * controller - check for overlap with IDAES PID block
-        * dynamic_block - how does this differ from standard IDAES blocks? Should it inherit from PrcoessBase?
-        * rolling - tools for rolling horizon models
-        * util - is naything here more general than just Capresse?
-    * ddm_learning - **why is this still here?** DDM learning tools have their own package now
-    * matopt - tools for materials optimization. Somewhat orphaned from rest of project?
-    * uq - tools for uncertainty propagation and quantification
-        * sens - tools for calcuating model sensitivity using sipopt and/or kaug
+<details>
+  <summary>apps</summary>
+    * apps
+        * capresse - tools for NMPC
+            * categorize - categorize Vars in differential and algebraic -**This looks like it could go in model statistics**
+            * controller - check for overlap with IDAES PID block
+            * dynamic_block - how does this differ from standard IDAES blocks? Should it inherit from PrcoessBase?
+            * rolling - tools for rolling horizon models
+            * util - is naything here more general than just Capresse?
+        * ddm_learning - **why is this still here?** DDM learning tools have their own package now
+        * matopt - tools for materials optimization. Somewhat orphaned from rest of project?
+        * uq - tools for uncertainty propagation and quantification
+            * sens - tools for calcuating model sensitivity using sipopt and/or kaug
+
 * commands - command line tools for IDAES
     * convergence
     * get_extensions
