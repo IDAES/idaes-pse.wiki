@@ -48,7 +48,8 @@ This list is intended to be a starting point for documenting useful supporting t
     * misc - miscellaneous utility functions from IDAES
 
         <details>
-            <summary>Avaialble functions</summary>
+            <summary>Available functions</summary>
+
             * get_solver - wrapper to return solver objects with ability to define defaults
             * add_object_reference - method to work around Pyomo's single-owner limitation. `References` are generally preferred, but this method is necessary when dealing with scalar components as a `Reference` always has an index.
             * extract_data
@@ -57,6 +58,7 @@ This list is intended to be a starting point for documenting useful supporting t
             * copy_port_values - **appears to duplicate `initialization.propagate_state`**
             * set_params_from_config - method to lookup ConfigBlock for parameter values, with unit conversion. **Some aspects of this maybe obsolete with updates to how Pyomo handles units.**
             * VarLikeExpression - extension of Pyomo `Expression` object which adds Exception messages for common activities on `Vars`. This is intended for specialized use in outlet Ports where we sometime use `Expressions` instead of `Vars` and uses might not be aware of this.
+
     </details>
 
     * model_diagnostics - tools for debugging and assessing potential points of failure in a model
