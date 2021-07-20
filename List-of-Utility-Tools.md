@@ -19,11 +19,11 @@ This list is intended to be a starting point for documenting useful supporting t
 
 * apps
     * caprese - tools for NMPC</summary>
-        * categorize - categorize Vars in differential and algebraic **This looks like it could go in model statistics**
+        * categorize - categorize variables and equations into differential and algebraic. This may be useful beyond Caprese.
         * controller - check for overlap with IDAES PID block
-        * dynamic_block - how does this differ from standard IDAES blocks? Should it inherit from PrcoessBase?
-        * rolling - tools for rolling horizon models
-        * util - is anything here more general than just Caprese?
+        * dynamic_block - an extension of Pyomo blocks that contains methods for working with time-indexed variables
+        * rolling - tools for storing data from rolling horizon simulations. Very rough. Should be replaced with Pandas data structures.
+        * util - contains a tool for integrating a model over a subset of the time domain
     * ddm_learning - **why is this still here?** DDM learning tools have their own package now
     * matopt - tools for materials optimization. Somewhat orphaned from rest of project?
     * uq - tools for uncertainty propagation and quantification
@@ -38,12 +38,13 @@ This list is intended to be a starting point for documenting useful supporting t
     * constants - class containing definitions of common physical constants with units
     * dyn_utils - tools for working with time indexed IDAES models
         * lots of useful methods for manipulating dynamic models
+        * Most of these have been superseded by (a) the Pyomo DAE flatten module and (b) the ability to get a ComponentUID of a slice.
     * exceptions - IDAES custom Exception types
     * expr_doc - Tools for documenting Expressions (?). Converts Pyomo Expression objects to sympy representations.
     * homotopy - IPOPT-based homotopy solver for Pyomo models
     * initialization - common methods for initializing IDAES models
         * propagate_state - ** appears to be duplicated by `misc.copy_port_values`
-        * initialize_by_time_element - check for overlap with `dyn_utils`
+        * initialize_by_time_element - "Integrates" a dynamic IDAES model
     * math - implementations of smooth approximations for `abs`, `min`, `max`, `sqrt` and `log` functions for use in Pyomo models
     * misc - miscellaneous utility functions from IDAES
 
