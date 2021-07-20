@@ -2,6 +2,19 @@ This list is intended to be a starting point for documenting useful supporting t
 
 # Pyomo
 
+## pyomo.util
+
+* calc_var_value
+    * Performs a single variable Newton solve to calculate the value of a variable from a constraint
+* slices
+    * slice_component_along_sets - A utility for taking a component data object and replacing indices corresponding to certain sets by slices. Indices may be in the component or any of its parent blocks.
+* subsystems
+    * create_subsystem_block - Returns a block that contains the user's constraints and variables as references. This block may be solved as a subsystem containing only the variables and constraints the user is interested in.
+    * TemporarySubsystemManager - A context manager that temporarily fixes and deactivates specified variables and constraints. Useful for fixing inputs then solving a square problem.
+    * ParamSweeper - An iterable context manager meant for testing that a solve calculates the values it is meant to calculate. A better name may be `ParamSweepTester`
+
+## pyomo.contrib
+
 # IDAES
 
 ## General Comments
