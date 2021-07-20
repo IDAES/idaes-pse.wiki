@@ -15,6 +15,11 @@ This list is intended to be a starting point for documenting useful supporting t
 
 ## pyomo.contrib
 
+* incidence_analysis
+    * maximum_matching - Performs a maximum matching of rows and columns in a sparse matrix.
+    * block_triangularize - Partitions the rows and columns of a square sparse matrix into strongly connected components in a topological order. These are exactly the diagonal blocks that may be solved/factorized independently of one another in an order such that this decomposition is valid.
+    * IncidenceGraphInterface - An interface into the maximum_matching and block_triangularize functionality for Pyomo models
+
 # IDAES
 
 ## General Comments
