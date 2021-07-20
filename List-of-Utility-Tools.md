@@ -20,8 +20,8 @@ This list is intended to be a starting point for documenting useful supporting t
 * apps
     * caprese - tools for NMPC</summary>
         * categorize - categorize variables and equations into differential and algebraic. This may be useful beyond Caprese.
-        * controller - check for overlap with IDAES PID block
         * dynamic_block - an extension of Pyomo blocks that contains methods for working with time-indexed variables
+        * controller - an extension of dynamic_block that contains methods for setting up piecewise constant inputs and tracking objective functions
         * rolling - tools for storing data from rolling horizon simulations. Very rough. Should be replaced with Pandas data structures.
         * util - contains a tool for integrating a model over a subset of the time domain
     * ddm_learning - **why is this still here?** DDM learning tools have their own package now
