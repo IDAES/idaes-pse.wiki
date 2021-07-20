@@ -64,7 +64,7 @@ This list is intended to be a starting point for documenting useful supporting t
 
     * model_diagnostics - tools for debugging and assessing potential points of failure in a model
         * DegeneracyHunter
-    * model_serializer - save and load models from json
+    * model_serializer - save and load model data from json
     * model_statistics - functions for counting number of variables, constraints and blocks on a model with various sub-categories
     * phase_equilibrium - tool for developing Txy plots
     * plot - tools for plotting dynamic results
