@@ -6,6 +6,8 @@ This list is intended to be a starting point for documenting useful supporting t
 
 * calc_var_value
     * Performs a single variable Newton solve to calculate the value of a variable from a constraint
+* check_units
+    * functions for checking units consistency in Pyomo expressions
 * slices
     * slice_component_along_sets - A utility for taking a component data object and replacing indices corresponding to certain sets by slices. Indices may be in the component or any of its parent blocks.
 * subsystems
@@ -15,10 +17,28 @@ This list is intended to be a starting point for documenting useful supporting t
 
 ## pyomo.contrib
 
+* appsi (the Automatic Persistent Pyomo Solver Interfaces)
+    * BETA solvers for supporting the rapid resolve of Pyomo models
+* derivatives
+    * tools for computing both symbolic and numeric derivatives of Pyomo expressions
+* fbbt
+    * tools for Feasibility Based Bounds Tightening of Pyomo models
+* gdpopt
+    * implementation of local or global logic-based outer approximation for directly solving GDP problems
 * incidence_analysis
     * maximum_matching - Performs a maximum matching of rows and columns in a sparse matrix.
     * block_triangularize - Partitions the rows and columns of a square sparse matrix into strongly connected components in a topological order. These are exactly the diagonal blocks that may be solved/factorized independently of one another in an order such that this decomposition is valid.
     * IncidenceGraphInterface - An interface into the maximum_matching and block_triangularize functionality for Pyomo models
+* mindtpy
+    * An open source MINLP solver implementing several strategies, including Outer Approximation
+* parmest
+    * tools for performing parameter estimation of Pyomo models
+* pyros
+    * the PyROS robust optimization solver, implementing the Generalized Robust Cutting Set algorithm
+* trustregion
+    * the reference implementation of the Trust Region solver
+* viewer
+    * a QT-based GUI for exploring Pyomo models
 
 # IDAES
 
