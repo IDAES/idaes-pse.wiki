@@ -9,6 +9,7 @@
     * [General Testing Standards](https://github.com/IDAES/idaes-pse/wiki/General-Testing-Standards)
     * [Model Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Model-Testing-Standards)
     * [IDAES Check Suite](https://github.com/IDAES/idaes-pse/wiki/IDAES-Check-Suite)
+* [Writing Documentation](https://github.com/IDAES/idaes-pse/wiki/Writing-Documentation)
 
 ## Standards Reviews
 
