@@ -1,3 +1,8 @@
+## Checklist
+
+- [ ] Run Black
+- [ ] Run pylint
+
 ## Code formatting
 
 ### Black
