@@ -15,6 +15,13 @@ python -m pip install black=22.1.0
 black path/to/dir
 ```
 
+#### Commits with black
+
+- bdf074f41a07efbe13559d1a7b6c629d3e1971b0 (PR #759)
+- 5ff6a842d8550e31b3a13f797f8a1680eba81fdb (PR #766)
+- 6b9181244449d41adb3266ece9cc88ab5f858b1a (PR #773)
+- 8300c28d8b70d1cc4517b32cc4c79b96bf355b2b (PR #773)
+
 ### pylint
 
 - pylint should be installed already as part of `requirements-dev.txt`
