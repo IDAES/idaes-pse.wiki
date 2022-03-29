@@ -2,6 +2,8 @@
 
 - [ ] Run Black
 - [ ] Run pylint
+- [ ] Open PR in `IDAES/idaes-pse`
+- [ ] Update IDAES/examples-pse#109 with what needs to be updated in the examples to track the changes introduced by the PR
 
 ## Code formatting
 
