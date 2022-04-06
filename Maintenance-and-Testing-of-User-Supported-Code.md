@@ -7,7 +7,7 @@ The responsibility for maintaining code in the `apps` and `models_extra` folders
 Whilst the standards for accepting contributions of user-supported code are lower than those for code to be included in the core codebase, a minimum set of minimum standards are required to ensure that contributed code is maintainable and of use to other users. In order for a contribution to be accepted as user-supported code, it must meet the following standards:
 
 1. A code owner must be identified who will be responsible for maintaining the code and addressing any test failures or issues that arise in the future.
-2. A set of basic `unit` tests (see [Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards)) which exercise the main parts of the code (ideal greater than 70% test coverage). These tests are required so that the core developer team can be notified if any changes to the core IDAES code or its dependencies break anything in the user-contributed code.
+2. A set of basic `unit` tests (see [Testing Standards](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards)) which exercise the main parts of the code (ideally greater than 70% test coverage). These tests are required so that the core developer team can be notified if any changes to the core IDAES code or its dependencies break anything in the user-contributed code.
 3. At least one `component` or `integration` test that applies the tool or model to a well-defined use case and check that the expected result is achieved.
 4. Some basic documentation describing the use of the tool or model and an example of how to apply it (this example can be the same as the test case used above).
 5. Code must pass the basic code-quality tests required by IDAES (`black` and `pylint`).
