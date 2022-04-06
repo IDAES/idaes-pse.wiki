@@ -1,5 +1,6 @@
 # IDAES Standards
 
+* [Repository Organization](https://github.com/IDAES/idaes-pse/wiki/Repository-Organization)
 * [Change Management Procedures](https://github.com/IDAES/idaes-pse/wiki/Change-Management-Procedures)
 * [General Standards](https://github.com/IDAES/idaes-pse/wiki/General-Coding-Standards)
 * [Naming Conventions](https://idaes-pse.readthedocs.io/en/stable/user_guide/conventions.html#thermophysical-and-transport-properties)
