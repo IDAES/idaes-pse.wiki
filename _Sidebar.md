@@ -22,6 +22,11 @@
 * [Cutting a Release](https://github.com/IDAES/idaes-pse/wiki/Cutting-a-release)
 * [Creating PyPi packages](https://github.com/IDAES/idaes-pse/wiki/Creating-a-PyPi-Package-for-idaes-pse)
 
+# How-tos for Developers
+
+* [Set up pre-commit](https://github.com/IDAES/idaes-pse/wiki/howto-pre-commit)
+* [Run pytest with coverage report](https://github.com/IDAES/idaes-pse/wiki/howto-pytest-coverage)
+
 # Other
 
 * [Utility Tools](https://github.com/IDAES/idaes-pse/wiki/List-of-Utility-Tools)
