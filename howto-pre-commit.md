@@ -6,7 +6,7 @@
 
 - Pre-commit hooks are scripts that are automatically run by Git "client-side" (i.e. on a developer's local machine) whenever `git commit` is run
 
-### How are pre-commit different from other automated code check?
+### How are pre-commit different from other automated code checks?
 
 - Pre-commit hooks are distinct (and, indeed, complementary) from "server-side" functionality, such as the check suite that is run when a local commit is pushed to the IDAES GitHub remote as part of the IDAES Continuous Integration (CI) workflow:
   - Pre-commit hooks run **locally**, **before** a commit is pushed
