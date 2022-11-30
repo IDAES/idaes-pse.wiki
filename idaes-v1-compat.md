@@ -1,6 +1,45 @@
 # IDAES v1 compatibility mode for IDAES v2
 
 To facilitate the transition to IDAES v2, THIS_RELEASE includes support for the IDAES v1 compatibility mode: a separate set of tools that, when activated, allows custom code using the IDAES v1 API to run with fewer or no errors and/or more informative messages.
+## How-to: Using IDAES v1 compatibility mode to adapt custom code to IDAES v2
+
+For the sake of example, the following instructions assume a Python script named `my_idaes_code.py` containing the custom code using the IDAES v1 API.
+
+### Step 0: creating and/or activating IDAES v2 environment
+
+```sh
+conda create --name idaes-v2-env python=3.10 --yes && conda activate idaes-v2-env
+pip install idaes-pse==THIS_VERSION
+```
+
+As a test, try running the code in `my_idaes_code.py` in this environment. In all likelihood, the execution will fail upon encountering a generic Python exception such as `ModuleNotFoundError`, `TypeError`, `AttributeError` etc.
+
+### Step 1: installing compatibility package
+
+First, ensure that the IDAES v2 environment has been activated. Then, run:
+
+```sh
+pip install https://github.com/IDAES/devtools@bwcompat
+```
+
+### Step 2: activating IDAES v1 compatibility at runtime
+
+Open `my_idaes_code.py` and add the following line at the top of the file. The line MUST be placed before any `idaes` module is imported.
+
+```py
+from _idaes_v1_compat import activate; activate()
+# the rest of my_models.py
+```
+
+After this, when `my_idaes_code.py` is run, a message should confirm that the IDAES v1 compatibility has been activated. After that, a number of deprecation warnings and other messages should be shown.
+
+The execution might still fail overall, but the IDAES v1 compatibility mode allows multiple errors to be displayed within a single run (along with more informative messages), which significantly speeds up the IDAES v2 conversion workflow.
+
+### Step 3: adapting the code to IDAES v2
+
+Using the messages shown, apply the necessary modifications to the code in `my_idaes_code.py`.
+
+To test whether the code is compatible with the IDAES v2 API, comment or remove the `from _idaes_v1_compat import ...` line before running the code again. If errors still occur, repeat the process starting at Step 2.
 
 
 ## Frequently Asked Questions
@@ -42,43 +81,4 @@ However, **the IDAES v1 series is entirely unsupported and no further updates ar
 - Installing and/or running the `idaes-pse==1.*` Python package might start failing at any time because to e.g. breaking changes in third-party dependencies. One way to (partially) address this is to create a complete snapshot of the environment where the code using IDAES v1 is known to be working, using e.g. container or VM images
 - Due to limited resources, **we will be unable to provide support for any question or support request related to continued use of IDAES v1**
 
-## How-to: Using IDAES v1 compatibility mode to adapt custom code to IDAES v2
-
-For the sake of example, the following instructions assume a Python script named `my_idaes_code.py` containing the custom code using the IDAES v1 API.
-
-### Step 0: creating and/or activating IDAES v2 environment
-
-```sh
-conda create --name idaes-v2-env python=3.10 --yes && conda activate idaes-v2-env
-pip install idaes-pse==THIS_VERSION
-```
-
-As a test, try running the code in `my_idaes_code.py` in this environment. In all likelihood, the execution will fail upon encountering a generic Python exception such as `ModuleNotFoundError`, `TypeError`, `AttributeError` etc.
-
-### Step 1: installing compatibility package
-
-First, ensure that the IDAES v2 environment has been activated. Then, run:
-
-```sh
-pip install https://github.com/IDAES/devtools@bwcompat
-```
-
-### Step 2: activating IDAES v1 compatibility at runtime
-
-Open `my_idaes_code.py` and add the following line at the top of the file. The line MUST be placed before any `idaes` module is imported.
-
-```py
-from _idaes_v1_compat import activate; activate()
-# the rest of my_models.py
-```
-
-After this, when `my_idaes_code.py` is run, a message should confirm that the IDAES v1 compatibility has been activated. After that, a number of deprecation warnings and other messages should be shown.
-
-The execution might still fail overall, but the IDAES v1 compatibility mode allows multiple errors to be displayed within a single run (along with more informative messages), which significantly speeds up the IDAES v2 conversion workflow.
-
-### Step 3: adapting the code to IDAES v2
-
-Using the messages shown, apply the necessary modifications to the code in `my_idaes_code.py`.
-
-To test whether the code is compatible with the IDAES v2 API, comment or remove the `from _idaes_v1_compat import ...` line before running the code again. If errors still occur, repeat the process starting at Step 2.
 
