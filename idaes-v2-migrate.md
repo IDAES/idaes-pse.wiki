@@ -55,6 +55,21 @@ my_opts = {"dynamic": False}
 
 ### `HeatExchanger` API
 
+The `HeatExchanger` API has been streamlined in IDAES v2. The most notable differences with respect to the v1 API are:
+
+- Instead of `side_1` and `side_2`, the two sides of the heat exchanger are called `hot_side` and `cold_side` respectively
+- Custom aliases for the two sides are specified as keyword argument (`hot_side_name` and `cold_side_name` resp.) when the `HeatExchanger` object is created
+- Instead of `inlet_1`, `outlet_1`, `inlet_2`, `outlet_2`, the inlet and outlet for each side will be accessible as `<side-name>_inlet` and `<side-name>_outlet` resp., so if e.g. `hx = HeatExchanger(hot_side_name="shell", cold_side_name="tube")`, the following attributes will be set on the `hx` object:
+  - `shell_inlet`
+  - `shell_outlet`
+  - `tube_inlet`
+  - `tube_outlet`
+
 #### How to migrate
 
-TODO
+Following the correspondence between v1 and v2 names described above, rename the attributes and/or `HeatExchanger` keyword arguments to match the v2 API. NOTE: this also includes using keyword arguments directly, as described in the "`ProcessBlock` init arguments" section.
+
+```diff
+-TODO
++TODO
+```
