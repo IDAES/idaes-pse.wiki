@@ -11,7 +11,7 @@ The internal structure of the top-level `idaes` Python package has undergone sig
 - In most cases, importable objects (subpackages/modules/classes/functions/...) available in v1 can still be imported from a different location (i.e. the import path has been modified)
 - In other cases, the importable object does not have a direct equivalent in the v2 API (i.e. the import path has been removed)
 
-For a list of the import path changes, users can refer to the specifications defined here:
+IN most cases, a deprecation warning is available through the v1 compatibility tool which will direct users to the new location where appropriate. For a list of the import path changes, users can refer to the specifications defined here:
 
 - Packages and modules ([link](https://github.com/IDAES/devtools/blob/bwcompat/src/_idaes_v1_compat/directives/packages.py))
 - Classes and functions ([link](https://github.com/IDAES/devtools/blob/bwcompat/src/_idaes_v1_compat/directives/module_attrs.py))
@@ -70,6 +70,14 @@ The `HeatExchanger` API has been streamlined in IDAES v2. The most notable diffe
 Following the correspondence between v1 and v2 names described above, rename the attributes and/or `HeatExchanger` keyword arguments to match the v2 API. NOTE: this also includes using keyword arguments directly, as described in the "`ProcessBlock` init arguments" section.
 
 ```diff
--TODO
-+TODO
+-model.fs.heat_exchanger = HeatExchanger(default={
+-    "delta_temperature_callback":delta_temperature_amtd_callback,
+-    "shell":{"property_package": model.fs.properties},
+-    "tube":{"property_package": model.fs.properties}})
++model.fs.heat_exchanger = HeatExchanger(
++    delta_temperature_callback=delta_temperature_amtd_callback,
++     hot_side_name="shell",
++     cold_side_name="tube",
++     shell={"property_package": model.fs.properties},
++     tube={"property_package": model.fs.properties})
 ```
