@@ -7,6 +7,7 @@ This guide shows how to migrate IDAES client code developed using the IDAES v1 A
 * [Import Paths](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#imports)
 * [`default` Argument](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#default)
 * [Heat Exchanger Naming](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#hxnames)
+* [Process Costing Tools](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#costing)
 
 <a name="imports"/>
 
@@ -90,3 +91,15 @@ For most cases, all that is required is to map the previous names for the sides 
 +    shell={"property_package": model.fs.properties},
 +    tube={"property_package": model.fs.properties})
 ```
+
+<a name="costing"/>
+
+### Process Costing API
+
+As part of the move to IDAES v2.0, a newer, more flexible API for process costing has been deployed and the older API will be fully deprecated in v2.0.
+
+An example of using the new tools can be [found here](https://github.com/IDAES/examples-pse/blob/main/src/Examples/Flowsheets/HDA_flowsheet_with_costing.ipynb).
+
+#### How to migrate
+
+TBA
