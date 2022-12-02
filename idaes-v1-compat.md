@@ -1,6 +1,6 @@
 # IDAES v1 compatibility mode for IDAES v2
 
-To facilitate the transition to IDAES v2, THIS_RELEASE includes support for the IDAES v1 compatibility mode: a separate set of tools that, when activated, allows custom code using the IDAES v1 API to run with fewer or no errors and/or more informative messages.
+To facilitate the transition to IDAES v2, the IDAES v2 beta release series (2.0.0b2) includes support for the IDAES v1 compatibility mode: a separate set of tools that, when activated, allows custom code using the IDAES v1 API to run with fewer or no errors and/or more informative messages.
 
 ## How-to: Using IDAES v1 compatibility mode to help migrating code to IDAES v2
 
@@ -10,7 +10,7 @@ For the sake of example, the following instructions assume a Python script named
 
 ```sh
 conda create --name idaes-v2-env python=3.10 --yes && conda activate idaes-v2-env
-pip install idaes-pse==THIS_RELEASE
+pip install idaes-pse --pre
 ```
 
 As a test, try running the code in `my_idaes_code.py` in this environment. In all likelihood, the execution will fail upon encountering a generic Python exception such as `ModuleNotFoundError`, `TypeError`, `AttributeError` etc.
