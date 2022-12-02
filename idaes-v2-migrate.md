@@ -4,6 +4,8 @@ This guide shows how to migrate IDAES client code developed using the IDAES v1 A
 
 ## List of v1 -> v2 API changes
 
+[Import Paths](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate)
+
 ### Import paths within the `idaes` package
 
 The internal structure of the top-level `idaes` Python package has undergone significant changes in the v1 -> v2 transition, which resulted in changes to the IDAES import paths:
