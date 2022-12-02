@@ -4,11 +4,9 @@ This guide shows how to migrate IDAES client code developed using the IDAES v1 A
 
 ## List of v1 -> v2 API changes
 
-[Import Paths](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#imports)
-
-[`default` Argument](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#default)
-
-[Heat Exchanger Naming](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#hxnames)
+* [Import Paths](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#imports)
+* [`default` Argument](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#default)
+* [Heat Exchanger Naming](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#hxnames)
 
 <a name="imports"/>
 
