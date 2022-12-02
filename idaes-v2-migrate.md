@@ -67,7 +67,7 @@ The `HeatExchanger` API has been streamlined in IDAES v2. The most notable diffe
 
 #### How to migrate
 
-Following the correspondence between v1 and v2 names described above, rename the attributes and/or `HeatExchanger` keyword arguments to match the v2 API. NOTE: this also includes using keyword arguments directly, as described in the "`ProcessBlock` init arguments" section.
+For most cases, all that is required is to map the previous names for the sides of the heat exchanger and set the `hot_side_name` and `cold_side_name` attributes. This will allow you to continue to use the old names elsewhere in the flowsheet, including setting configuration arguments for each side of the heat exchanger. An example for a 0D heat exchanger is shown below:
 
 ```diff
 -model.fs.heat_exchanger = HeatExchanger(default={
@@ -76,8 +76,8 @@ Following the correspondence between v1 and v2 names described above, rename the
 -    "tube":{"property_package": model.fs.properties}})
 +model.fs.heat_exchanger = HeatExchanger(
 +    delta_temperature_callback=delta_temperature_amtd_callback,
-+     hot_side_name="shell",
-+     cold_side_name="tube",
-+     shell={"property_package": model.fs.properties},
-+     tube={"property_package": model.fs.properties})
++    hot_side_name="shell",
++    cold_side_name="tube",
++    shell={"property_package": model.fs.properties},
++    tube={"property_package": model.fs.properties})
 ```
