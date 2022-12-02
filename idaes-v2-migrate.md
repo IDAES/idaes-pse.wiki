@@ -5,6 +5,8 @@ This guide shows how to migrate IDAES client code developed using the IDAES v1 A
 ## List of v1 -> v2 API changes
 
 [Import Paths](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#imports)
+[`default` Argument](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#default)
+[Heat Exchanger Naming](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate#hxnames)
 
 <a name="imports"/>
 
@@ -35,6 +37,8 @@ If the v1 import path has a direct replacement in v2, it is sufficient to modify
 If the v1 import path has been removed, a non-direct alternative might still be available.
 If this is the case and the affected import path is not addressed in this guide, feel free to contact the IDAES team using one of the available support channels.
 
+<a name="default"/>
+
 ### `ProcessBlock` init arguments
 
 In IDAES v1, when creating instances of any class inheriting from `ProcessBlock`, options had to be supplied as a dictionary object passed to the `default` keyword argument (kwarg). In IDAES v2, the same options are are passed directly as keyword arguments.
@@ -56,6 +60,7 @@ my_opts = {"dynamic": False}
 -pb = ProcessBlock(default=my_opts)
 +pb = ProcessBlock(**my_opts)
 ```
+<a name="hxnames"/>
 
 ### `HeatExchanger` API
 
