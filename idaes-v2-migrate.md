@@ -96,10 +96,37 @@ For most cases, all that is required is to map the previous names for the sides 
 
 ### Process Costing API
 
-As part of the move to IDAES v2.0, a newer, more flexible API for process costing has been deployed and the older API will be fully deprecated in v2.0.
+As part of the move to IDAES v2.0, a more flexible API for process costing has been deployed and the older API will be fully deprecated in v2.0.
 
 An example of using the new tools can be [found here](https://github.com/IDAES/examples-pse/blob/main/src/Examples/Flowsheets/HDA_flowsheet_with_costing.ipynb).
 
 #### How to migrate
 
-TBA
+##### Using a Costing Package
+
+Below is an example of using the inbuilt example costing library (base on the textbook "Process and Product Design Principles: Synthesis, Analysis, and Evaluation" by Seider, Seader, Lewin, and Windagdo, 3rd Ed.) using the old and new APIs:
+
+```diff
+-m.fs.hx.get_costing(**kwargs)
++from idaes.models.costing.SSLW import SSLWCosting
++m.fs.costing = SSLWCosting()
++m.fs.hx.costing = UnitModelCostingBlock(
++    flowsheet_costing_block=m.fs.costing,
++    costing_method=SSLWCosting.cost_heat_exchanger,
++    costing_method_arguments=**kwargs)
+```
+
+The key differences are:
+
+1. the need to import the desired costing package and explicitly declare the flowsheet level costing object, 
+2. the need to explicitly declare a `UnitModelCostingBlock` associated with the unit to be costed, and
+3. the ability to explicitly define the costing method to use when costing the unit (which does not need to come from the same costing package as was used for the flowsheet costing object). Costing packages may implement a default mapping of unit operation types to costing methods, in which case this argument is optional.
+
+##### Using Custom Costing Correlations
+
+The new API supports custom costing correlations in a number of ways. Firstly, the `costing_method` argument above can be any user-defined method which implements the correlations for costing a piece of equipment. Thus, any existing custom costing correlations can be adapted to work in the new API with a minimum of effort.
+
+For those looking to build custom costing packages, the [inbuilt example](https://github.com/IDAES/idaes-pse/blob/main/idaes/models/costing/SSLW.py) can be used as a starting point. The key elements are:
+
+* a `build_global_params` method which defines any global parameters that are required which corresponds to the previous `global_costing_parameters` function, and
+* and a library of costing methods for different pieces of equipment as discussed above.
