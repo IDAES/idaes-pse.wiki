@@ -1,5 +1,6 @@
 # IDAES v1 to v2 Conversion
 
+* [IDAES v2 home](https://github.com/IDAES/idaes-pse/wiki/idaes-v2)
 * [Compatibility Tool](https://github.com/IDAES/idaes-pse/wiki/idaes-v1-compat)
 * [Migration Guide](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate)
 
