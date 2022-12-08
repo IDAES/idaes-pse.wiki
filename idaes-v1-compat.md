@@ -10,7 +10,7 @@ For the sake of example, the following instructions assume a Python script named
 
 ```sh
 conda create --name idaes-v2-env python=3.10 --yes && conda activate idaes-v2-env
-pip install idaes-pse --pre
+pip install idaes-pse --pre && idaes get-extensions --verbose
 ```
 
 As a test, try running the code in `my_idaes_code.py` in this environment. In all likelihood, the execution will fail upon encountering a generic Python exception such as `ModuleNotFoundError`, `TypeError`, `AttributeError` etc.
