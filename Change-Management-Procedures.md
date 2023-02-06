@@ -27,10 +27,14 @@ All core code must have good documentation which covers all aspects of the tool/
 
 ### Testing
 
-* unit testing
-* backward compatibility testing
-* robustness and verification testing
-* performance testing
+For more information on testing of the IDAES code base, see [here](https://github.com/IDAES/idaes-pse/wiki/Testing-Standards).
+
+In order to ensure that the core code is working property and that backward compatibility is maintained, the following types of tests are run on a regular basis. The IDAES development team is working towards ensuring that these tests are run for all core code.
+
+* Unit and integration testing, which tests that code functions as expected.
+* Backward compatibility testing, which ensures that APIs do not change without warning and match published examples.
+* Robustness and verification testing, which models and tool that code works across a wide range of inputs and provide the correct answer (verified by published experimental data where possible).
+* Performance testing, which tests that changes to the code base do not degrade performance and execution time for the code.
 
 ### Deprecation
 
