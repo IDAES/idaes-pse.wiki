@@ -1,8 +1,8 @@
-# IDAES v1 to v2
+# How-tos for Developers
 
-* [IDAES v2 home](https://github.com/IDAES/idaes-pse/wiki/idaes-v2)
-* [Compatibility Tool](https://github.com/IDAES/idaes-pse/wiki/idaes-v1-compat)
-* [Migration Guide](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate)
+* [Set up pre-commit](https://github.com/IDAES/idaes-pse/wiki/howto-pre-commit)
+* [Run pytest with coverage report](https://github.com/IDAES/idaes-pse/wiki/howto-pytest-coverage)
+* [Run Pylint locally](https://github.com/IDAES/idaes-pse/wiki/Using-pylint-for-local-development)
 
 # IDAES Standards
 
@@ -28,11 +28,12 @@
 * [Cutting a Release](https://github.com/IDAES/idaes-pse/wiki/Cutting-a-release)
 * [Creating PyPi packages](https://github.com/IDAES/idaes-pse/wiki/Creating-a-PyPi-Package-for-idaes-pse)
 
-# How-tos for Developers
-
-* [Set up pre-commit](https://github.com/IDAES/idaes-pse/wiki/howto-pre-commit)
-* [Run pytest with coverage report](https://github.com/IDAES/idaes-pse/wiki/howto-pytest-coverage)
-
 # Other
 
 * [Utility Tools](https://github.com/IDAES/idaes-pse/wiki/List-of-Utility-Tools)
+
+# IDAES v1 to v2
+
+* [IDAES v2 home](https://github.com/IDAES/idaes-pse/wiki/idaes-v2)
+* [Compatibility Tool](https://github.com/IDAES/idaes-pse/wiki/idaes-v1-compat)
+* [Migration Guide](https://github.com/IDAES/idaes-pse/wiki/idaes-v2-migrate)
