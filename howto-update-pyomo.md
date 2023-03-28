@@ -8,11 +8,21 @@ The naming scheme (not enforced) for the tag is `X.Y.Z.idaes.YYYY.MM.DD`, where 
 
 ### Step 2: update the `pyomo` requirement in `setup.py`
 
-Open `setup.py` and locate the `DEPENDENCIES_FOR_PRERELEASE_VERSION` variable (should be a list) and change so that it looks like:
+Open `setup.py` and locate the `install_requires` keyword argument in the call to the `setup()` function. Locate the line starting with `pyomo` and change it so that it looks like:
 
 ```py
 # contents of setup.py
-DEPENDENCIES_FOR_PRERELEASE_VERSION = [
-    "pyomo @ https://github.com/IDAES/pyomo/archive/X.Y.Z.idaes.YYYY.MM.DD.zip",
-]
+setup(
+    ...
+    install_requires=[
+        ...
+        "pyomo @ https://github.com/IDAES/pyomo/archive/X.Y.Z.idaes.YYYY.MM.DD.zip",
+        ...
+    ],
+...
+)
 ```
+
+**IMPORTANT** Remember to run `black .` before committing to ensure that `setup.py` is formatted correctly.
+
+**IMPORTANT** Using a URL in a requirement specification is supported just fine by pip, but explicitly not allowed by PyPI. All URLs in dependencies specified in `setup.py` MUST be removed before cutting a release, otherwise the `twine upload ...` step will fail.
