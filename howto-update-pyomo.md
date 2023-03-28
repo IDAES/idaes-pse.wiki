@@ -2,7 +2,7 @@
 
 ## For development (as opposed to for a release)
 
-### Step 1: create a tag in the `IDAES/Pyomo` fork
+### Step 1: create a tag in the [`IDAES/pyomo`](https://github.com/IDAES/pyomo) fork
 
 The naming scheme (not enforced) for the tag is `X.Y.Z.idaes.YYYY.MM.DD`, where X, Y, Z are the major, minor, and patch versions of Pyomo.
 
