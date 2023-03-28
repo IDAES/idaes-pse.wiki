@@ -3,6 +3,7 @@
 * [Set up pre-commit](https://github.com/IDAES/idaes-pse/wiki/howto-pre-commit)
 * [Run pytest with coverage report](https://github.com/IDAES/idaes-pse/wiki/howto-pytest-coverage)
 * [Run Pylint locally](https://github.com/IDAES/idaes-pse/wiki/Using-pylint-for-local-development)
+* [Update the Pyomo version](https://github.com/IDAES/idaes-pse/wiki/howto-update-pyomo)
 
 # IDAES Standards
 
