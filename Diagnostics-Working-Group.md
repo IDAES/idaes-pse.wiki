@@ -8,7 +8,7 @@
 * Michael Bynum 
 * Bethany Nicholson
 * Soraya Rawlings
-* Ben Kneuven 
+* Ben Knueven 
 * Adam Atia
 * Carl Laird
 * Brandon Paul
