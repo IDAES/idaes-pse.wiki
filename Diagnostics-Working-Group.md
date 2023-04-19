@@ -148,6 +148,7 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
 
 Should consider prioritizing
 
+* Alex Dowling
 * Mayo 
 * Xiangyu 
 * Ilayda 
