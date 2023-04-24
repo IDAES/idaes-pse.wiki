@@ -39,6 +39,8 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
          * Should do some research on the “right” way to do this
          * How do you document troubleshooting?
          * Examples of good troubleshooting: git?
+         * Example of good troubleshooting: I ordered a refurbished cell phone recently and it came with a "receipt" of diagnostic results, basically just a laundry list of the tests that were run and their status, e.g. "Wifi: Successful, Speaker: Successful, ..." -Robby
+         * Example of good troubleshooting: Diagnostics that a technician runs on a car battery. -Robby
 
       * an initial diagnostics toolbox to support workflow
 
