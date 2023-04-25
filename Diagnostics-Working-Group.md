@@ -15,6 +15,18 @@
 
 # Meeting Agenda and Notes
 
+## 25th April 2023
+
+* Include a suggestion to prepare any examples a user might have and want to show during interviews, incl. sharing screen if they want - emphasize that this is optional, but nice if they have something ready.
+* Need to remember to request permission to record in advance.
+* How to generate transcripts - can generate them from the Zoom recording, but not linked to recording (i.e. no timestamp for the comment).
+* Distill the results before sending out the draft workflow to interviewees.
+* Draft of email for next meeting.
+* First test interviewees: Robby, Hunter Barber, John Eslick (if needed)
+* Who should be the interviewers: Sarah, Andrew, Dan
+* Doodle poll between Sarah, Dan and I to find candidate times, then reach out to targets.
+* Hold next meeting once first interviews are done - Andrew to cancel meetings once we know when this will be.
+
 ## 17th April 2023 – First Working Group Meeting
 
 Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, Ben
@@ -78,7 +90,7 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
    2. What problems have you encountered when building and solving IDAES/Pyomo models (or have been asked to help troubleshoot)?
    3. What are the most common issues you encounter (or get asked for help with)?
    4. How did you know you had a problem?
-   5. How did you work out where to start (is it construction, initialization, final solve)?
+   5. How did you work out where to start with finding and solving the problem (is it construction, initialization, final solve)?
    6. Did you manage to resolve the problem? If not, where did you get stuck?
    7. What steps did you take to resolve the problem?
    8. What were the resources and tools that you used to diagnose and resolve the problem?
@@ -87,12 +99,12 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
       3. How easy was the tool to use?
       4. How easy was it to interpret the tool output?
       5. Any other comments on the tool?
+      6. Any suggestions on how the documentation of the tool could be improved?
 
    9. When you do get a feasible/optimal solution, what do you do to verify/validate it?
    10. What do you do to avoid problems occurring in the first place?
    11. What would have helped you most as a new user learning how to debug and troubleshoot IDAES models (and EO models in general)? 
-   12. What do you think the most are confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
-   13. Walk through of draft workflow
+   12. What do you think are the most confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
 
 # Draft Workflow
 
