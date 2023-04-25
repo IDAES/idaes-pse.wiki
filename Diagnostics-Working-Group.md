@@ -78,7 +78,7 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
    2. What problems have you encountered when building and solving IDAES/Pyomo models (or have been asked to help troubleshoot)?
    3. What are the most common issues you encounter (or get asked for help with)?
    4. How did you know you had a problem?
-   5. How did you know work out where to start (is it construction, initialization, final solve)?
+   5. How did you work out where to start (is it construction, initialization, final solve)?
    6. Did you manage to resolve the problem? If not, where did you get stuck?
    7. What steps did you take to resolve the problem?
    8. What were the resources and tools that you used to diagnose and resolve the problem?
