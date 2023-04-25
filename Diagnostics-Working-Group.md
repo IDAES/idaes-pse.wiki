@@ -22,12 +22,12 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
 1. What do we mean by model diagnostics/troubleshooting?
 
    1. How do I know if I might have a problem (what symptoms to look for)?
-       Optimal solution does not guarantee a correct solution; some problems can still give “optimal” solutions.
-       This should include model construction errors (Pyomo and IDAES exceptions) and warning messages (loggers).
-       Problem (e.g., MIP vs. NLP) and solver specific symptoms
-       Python specific issues, notably combining packages.
-       At what point does the user reach out for help (i.e., when do they assume it is a bug and not user error). Be more intentional about warnings/error where users should report issues.
-       Will need to prioritize – this is too much to address in one go
+       * Optimal solution does not guarantee a correct solution; some problems can still give “optimal” solutions.
+       * This should include model construction errors (Pyomo and IDAES exceptions) and warning messages (loggers).
+       * Problem (e.g., MIP vs. NLP) and solver specific symptoms
+       * Python specific issues, notably combining packages.
+       * At what point does the user reach out for help (i.e., when do they assume it is a bug and not user error). Be more intentional about warnings/error where users should report issues.
+       * Will need to prioritize – this is too much to address in one go
 
    2. How do I narrow down possible causes of problem (common causes of symptoms)?
    3. What tools should I use to identify root cause of problems (tools to use)?
