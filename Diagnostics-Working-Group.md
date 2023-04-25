@@ -22,9 +22,11 @@
 * How to generate transcripts - can generate them from the Zoom recording, but not linked to recording (i.e. no timestamp for the comment).
 * Distill the results before sending out the draft workflow to interviewees.
 * Draft of email for next meeting.
-* First test interviewees: Robby, Hunter Barber, John Eslick (if needed)
-* Who should be the interviewers: Sarah, Andrew, Dan
-* Doodle poll between Sarah, Dan and I to find candidate times, then reach out to targets.
+* Initial interviews:
+    * First test interviewees: Robby, Hunter Barber, John Eslick (if needed)
+    * Who should be the interviewers: Sarah, Andrew, Dan
+    * Doodle poll between Sarah, Dan and Andrew to find candidate times, then reach out to targets.
+
 * Hold next meeting once first interviews are done - Andrew to cancel meetings once we know when this will be.
 
 ## 17th April 2023 – First Working Group Meeting
@@ -84,16 +86,21 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
    * Cadence, agenda 
    * Move agenda and draft workflows to IDAES wiki
 
-# Draft Interview Questions
+# Draft Interview Procedure
 
-   1. What level of users would you consider yourself? Do other users come to you for help on troubleshooting?
-   2. What problems have you encountered when building and solving IDAES/Pyomo models (or have been asked to help troubleshoot)?
-   3. What are the most common issues you encounter (or get asked for help with)?
-   4. How did you know you had a problem?
-   5. How did you work out where to start with finding and solving the problem (is it construction, initialization, final solve)?
-   6. Did you manage to resolve the problem? If not, where did you get stuck?
-   7. What steps did you take to resolve the problem?
-   8. What were the resources and tools that you used to diagnose and resolve the problem?
+## Email
+
+## Questions
+
+   1. Do we have permission to record this meeting?
+   2. What level of user would you consider yourself? Do other users come to you for help on troubleshooting?
+   3. What problems have you encountered when building and solving IDAES/Pyomo models (or have been asked to help troubleshoot)?
+   4. What are the most common issues you encounter (or get asked for help with)?
+   5. How did you know you had a problem?
+   6. How did you work out where to start with finding and solving the problem (is it construction, initialization, final solve)?
+   7. Did you manage to resolve the problem? If not, where did you get stuck?
+   8. What steps did you take to resolve the problem?
+   9. What were the resources and tools that you used to diagnose and resolve the problem?
       1. Where did you find the tool?
       2. How did you learn to use the tool?
       3. How easy was the tool to use?
@@ -101,10 +108,10 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
       5. Any other comments on the tool?
       6. Any suggestions on how the documentation of the tool could be improved?
 
-   9. When you do get a feasible/optimal solution, what do you do to verify/validate it?
-   10. What do you do to avoid problems occurring in the first place?
-   11. What would have helped you most as a new user learning how to debug and troubleshoot IDAES models (and EO models in general)? 
-   12. What do you think are the most confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
+   10. When you do get a feasible/optimal solution, what do you do to verify/validate it?
+   11. What do you do to avoid problems occurring in the first place?
+   12. What would have helped you most as a new user learning how to debug and troubleshoot IDAES models (and EO models in general)? 
+   13. What do you think are the most confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
 
 # Draft Workflow
 
