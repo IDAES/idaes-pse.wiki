@@ -90,6 +90,8 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
 
 ## Draft Email
 
+Subject: Invitation to provide input on IDAES diagnostics tools
+
 Dear [Insert Name],
 
 As you may be aware, this year the IDAES development team is focusing on developing an example workflow for diagnosing model issues and improving the associated diagnostics tools within IDAES. As part of this effort, we would like to draw on knowledge and experience of our user base in order to identify the common workflows and areas of improvement required.
