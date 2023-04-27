@@ -92,9 +92,9 @@ Attendance: Andrew, Bethany, Brandon, Robby, Soraya, Adam, Sarah, John S., Dan, 
 
 Dear [Insert Name],
 
-As you may be aware, this year the IDAES development team is focusing on developing an example workflow for diagnosing model issues and improving the associated diagnostics tools within IDAES. As part of this effort, we would like to collect the accumulate knowledge and experience of our user base in order to identify the common workflows and areas of improvement required.
+As you may be aware, this year the IDAES development team is focusing on developing an example workflow for diagnosing model issues and improving the associated diagnostics tools within IDAES. As part of this effort, we would like to draw on knowledge and experience of our user base in order to identify the common workflows and areas of improvement required.
 
-As an experienced user of the IDAES tools, we would like to interview you about your experiences troubleshooting issues with IDAES (and Pyomo) models, and what problems have you encountered when building and solving IDAES/Pyomo models (or have been asked to help troubleshoot). We would welcome any examples or case studies you think would be valuable to share, however do not feel that you need to prepare anything for this interview. Please note that we would like to record these interviews if possible for future reference, so please do not include any proprietary examples.
+As an experienced user of the IDAES tools, we would like to interview you about your experiences troubleshooting issues with IDAES (and Pyomo) models. We would welcome any examples or case studies you think would be valuable to share, however do not feel that you need to prepare anything for this interview. Please note that we plan to record these interviews if possible for future reference, so please do not include any proprietary examples. A list of interview questions will be provided in advance.
 
 We would appreciate it if you could fill out the Doodle poll below indicating your availability to talk to the diagnostics team:
 
