@@ -199,8 +199,13 @@ Should consider prioritizing
 * Jinliang 
 * Daison 
 * Alex Dowling 
-* Hunter Barber 
+* Kanishka Ghosh
 * Markus Droeuven 
 * Miguel Zamarripa 
 * Tim Batholomew 
 * Alex Dudchenko 
+
+Scheduled/Completed:
+
+* Robby Parker
+* Hunter Barber 
