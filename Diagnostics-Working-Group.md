@@ -203,7 +203,8 @@ Should consider prioritizing
 * Markus Droeuven 
 * Miguel Zamarripa 
 * Tim Batholomew 
-* Alex Dudchenko 
+* Alex Dudchenko
+* Damien (Alex's student)
 
 Scheduled/Completed:
 
