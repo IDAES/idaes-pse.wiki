@@ -124,11 +124,11 @@ Andrew Lee on behalf of the IDAES diagnostics team
       4. How easy was it to interpret the tool output?
       5. Any other comments on the tool?
       6. Any suggestions on how the documentation of the tool could be improved?
-
-   10. When you do get a feasible/optimal solution, what do you do to verify/validate it?
-   11. What do you do to avoid problems occurring in the first place?
-   12. What would have helped you most as a new user learning how to debug and troubleshoot IDAES models (and EO models in general)? 
-   13. What do you think are the most confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
+   10. Are there any things you would like to have, or have written yourself, to display or visualize information to help diagnose problems?"
+   11. When you do get a feasible/optimal solution, what do you do to verify/validate it?
+   12. What do you do to avoid problems occurring in the first place?
+   13. What would have helped you most as a new user learning how to debug and troubleshoot IDAES models (and EO models in general)? 
+   14. What do you think are the most confusing/difficult aspects of building and debugging IDAES models (and EO models in general)? 
 
 # Draft Workflow
 
