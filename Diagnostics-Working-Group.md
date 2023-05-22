@@ -186,27 +186,30 @@ Andrew Lee on behalf of the IDAES diagnostics team
 
 Should consider prioritizing
 
-* Mayo 
-* Xiangyu 
-* Ilayda 
-* Jason Sherman 
-* Doug Allan 
-* Radhakrishna 
-* Alejandro 
-* John Eslick 
-* Anca 
-* Anuja 
-* Jinliang 
-* Daison 
-* Alex Dowling 
-* Kanishka Ghosh
-* Markus Droeuven 
-* Miguel Zamarripa 
-* Tim Batholomew 
-* Alex Dudchenko
-* Damien (Alex's student)
+* Mayo
+* Xiangyu
+* Ilayda
+* Jason Sherman
+* Radhakrishna
+* Alejandro
+* Anca
+* Anuja
+* Jinliang
+* Daison
+* Markus Droeuven
+* Miguel Zamarripa
+* Tim Batholomew
 
-Scheduled/Completed:
+Scheduled:
+
+* Alex Dudchenko
+* Alex Dowling
+* Kanishka Ghosh
+* Damien Agi
+* John Eslick
+* Doug Allan
+
+Completed:
 
 * Robby Parker
-* Hunter Barber 
+* Hunter Barber
