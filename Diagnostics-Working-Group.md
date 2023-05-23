@@ -207,7 +207,7 @@ Should consider prioritizing
 Third Round:
 
 * Miguel Zamarripa
-* Xiangyu (CMU Gounaris - MATOPT maintainer) - graduates in a month or so
+* Xiangyu Yin (CMU Gounaris - MATOPT maintainer) - graduates in a month or so
 * Ilayda
 * Chenyu Wang
 * Marcus Holly
