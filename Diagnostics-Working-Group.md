@@ -30,6 +30,8 @@
 * Need a high level summary of results
   * A list of names of what needs to be done, but not the details/how
   * List of common issues that arise with number of times they come up in interviews. Also link these to which interviews they came up in.
+* Robby and Ben K. do not have access to Box
+  * Get them access, and then work from Box for all editing.
 
 ## 25th April 2023
 
@@ -202,9 +204,19 @@ Andrew Lee on behalf of the IDAES diagnostics team
 
 Should consider prioritizing
 
+Third Round:
+
+* Miguel Zamarripa
+* Xiangyu (CMU Gounaris - MATOPT maintainer) - graduates in a month or so
+* Ilayda
+* Chenyu Wang
+* Marcus Holly
+* Ben K.
+
+Possible Others:
+
 * Mayo
 * Xiangyu
-* Ilayda
 * Jason Sherman
 * Radhakrishna
 * Alejandro
@@ -213,7 +225,6 @@ Should consider prioritizing
 * Jinliang
 * Daison
 * Markus Droeuven
-* Miguel Zamarripa
 * Tim Batholomew
 
 Scheduled:
