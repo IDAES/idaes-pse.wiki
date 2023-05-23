@@ -13,6 +13,10 @@
 * Carl Laird
 * Brandon Paul
 
+# Documents
+
+[Interview takeaways (google slides)](https://docs.google.com/presentation/d/1rEkdzwfxWsEcmBg8_W-XxRT41oGV0kHB1U8ULq3b-hs/edit?usp=sharing)
+
 # Meeting Agenda and Notes
 
 ## 25th April 2023
