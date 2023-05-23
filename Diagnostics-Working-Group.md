@@ -19,6 +19,15 @@
 
 # Meeting Agenda and Notes
 
+## 23rd May 2023
+
+* What do we do with all of these notes, and how do we aggregate them?
+  * Start with the takeaways
+  * Do we have people with the time to review the interview notes?
+    * Bethany, Adam, Dan
+    * Recordings are currently hosted on Drive
+    * Suggestions: email notes, transcripts to reviewer on a case-by-case basis
+
 ## 25th April 2023
 
 * Include a suggestion to prepare any examples a user might have and want to show during interviews, incl. sharing screen if they want - emphasize that this is optional, but nice if they have something ready.
@@ -213,7 +222,7 @@ Scheduled:
 
 Completed:
 
-* Robby Parker
+* Robby Parker (reviewed by Bethany)
 * Hunter Barber
 * Kanishka Ghosh
 * John Eslick
