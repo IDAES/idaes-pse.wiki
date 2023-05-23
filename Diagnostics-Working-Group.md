@@ -204,12 +204,12 @@ Scheduled:
 
 * Alex Dudchenko
 * Alex Dowling
-* Kanishka Ghosh
 * Damien Agi
-* John Eslick
 * Doug Allan
 
 Completed:
 
 * Robby Parker
 * Hunter Barber
+* Kanishka Ghosh
+* John Eslick
