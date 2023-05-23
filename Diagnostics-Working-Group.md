@@ -27,6 +27,9 @@
     * Bethany, Adam, Dan
     * Recordings are currently hosted on Drive
     * Suggestions: email notes, transcripts to reviewer on a case-by-case basis
+* Need a high level summary of results
+  * A list of names of what needs to be done, but not the details/how
+  * List of common issues that arise with number of times they come up in interviews. Also link these to which interviews they came up in.
 
 ## 25th April 2023
 
