@@ -229,9 +229,6 @@ Possible Others:
 
 Scheduled:
 
-* Alex Dudchenko
-* Alex Dowling
-* Damien Agi
 * Doug Allan
 
 Completed:
@@ -240,3 +237,6 @@ Completed:
 * Hunter Barber
 * Kanishka Ghosh
 * John Eslick
+* Alex Dudchenko
+* Alex Dowling
+* Damien Agi
