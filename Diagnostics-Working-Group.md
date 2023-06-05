@@ -229,7 +229,6 @@ Possible Others:
 
 Scheduled:
 
-* Doug Allan
 
 Completed:
 
@@ -240,3 +239,4 @@ Completed:
 * Alex Dudchenko
 * Alex Dowling
 * Damien Agi
+* Doug Allan
