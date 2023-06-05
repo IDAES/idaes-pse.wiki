@@ -209,7 +209,6 @@ Third Round:
 * Miguel Zamarripa
 * Chenyu Wang
 * Marcus Holly
-
 * Ben K.
 * Xiangyu Yin
 * Ilayda
