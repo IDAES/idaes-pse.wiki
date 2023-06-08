@@ -209,9 +209,7 @@ Third Round:
 * Miguel Zamarripa
 * Chenyu Wang
 * Marcus Holly
-* Ben K.
 * Xiangyu Yin
-* Ilayda
 
 Possible Others:
 
@@ -229,6 +227,8 @@ Possible Others:
 
 Scheduled:
 
+* Ben K.
+* Ilayda
 
 Completed:
 
