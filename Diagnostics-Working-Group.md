@@ -206,9 +206,6 @@ Should consider prioritizing
 
 Third Round:
 
-* Miguel Zamarripa
-* Chenyu Wang
-* Marcus Holly
 * Xiangyu Yin
 
 Possible Others:
@@ -229,6 +226,9 @@ Scheduled:
 
 * Ben K.
 * Ilayda
+* Miguel Zamarripa
+* Chenyu Wang
+* Marcus Holly
 
 Completed:
 
