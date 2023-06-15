@@ -5,6 +5,6 @@
 
 ## Flowchart
 
-![Flowchart](https://drive.google.com/file/d/1eR-0KzbfdCwVhwkqZ5x21VqqKPeUcGKk/view?usp=sharing)
+![Flowchart](https://github.com/IDAES/idaes-pse/blob/main/docs/static/extra/DiagnosticsFlowchart.png)
 
 ## Explanation
