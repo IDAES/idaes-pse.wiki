@@ -6,6 +6,10 @@
 * [Update the Pyomo version](https://github.com/IDAES/idaes-pse/wiki/howto-update-pyomo)
 * [Install Pyomo from a local Git clone](https://github.com/IDAES/idaes-pse/wiki/howto-install-pyomo-local)
 
+# Diagnostics
+* [Diagnostics Working Group](https://github.com/IDAES/idaes-pse/wiki/Diagnostics-Working-Group)
+* [Diagnostics Flowchart](https://github.com/IDAES/idaes-pse/wiki/Diagnostics-Flowchart)
+
 # IDAES Standards
 
 * [Repository Organization](https://github.com/IDAES/idaes-pse/wiki/Repository-Organization)
