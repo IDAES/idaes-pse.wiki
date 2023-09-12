@@ -19,6 +19,11 @@
 
 # Meeting Agenda and Notes
 
+## 12 September 2023
+Attending: Andrew, Bethany, Adam A., Soraya, Miranda, Brandon, Ben K., Michael Bynum
+
+* [idaes-pse PR 1268](https://github.com/IDAES/idaes-pse/pull/1268)
+
 ## 23rd May 2023
 
 * What do we do with all of these notes, and how do we aggregate them?
