@@ -5,7 +5,7 @@
 * [Run Pylint locally](https://github.com/IDAES/idaes-pse/wiki/Using-pylint-for-local-development)
 * [Update the Pyomo version](https://github.com/IDAES/idaes-pse/wiki/howto-update-pyomo)
 * [Install Pyomo from a local Git clone](https://github.com/IDAES/idaes-pse/wiki/howto-install-pyomo-local)
-* [Configure Git with GitHub credentials](https://github.com/IDAES/idaes-pse/wiki/howto-github-auth)
+* [Set up GitHub authentication with GCM](https://github.com/IDAES/idaes-pse/wiki/howto-github-auth)
 
 # Diagnostics
 * [Diagnostics Working Group](https://github.com/IDAES/idaes-pse/wiki/Diagnostics-Working-Group)
