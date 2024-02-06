@@ -1,0 +1,4 @@
+This is a page in order to gather thoughts about how a future version of the modular property framework should be organized, especially if the changes required would require a fundamental rewrite to implement. **This page does not imply that such a rewrite is going to happen in the near future.**
+
+1. Consider implementing separate EoS objects that are then used by phase objects, instead of the current paradigm in which an EoS is created for each phase. This change would make checking that the same EoS *and EoS options* are used by both phases easier for situations in which that's desirable, such as fluids that may be supercritical.
+2. ..?
