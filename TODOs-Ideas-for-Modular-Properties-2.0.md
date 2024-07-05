@@ -2,4 +2,5 @@ This is a page in order to gather thoughts about how a future version of the mod
 
 1. Consider implementing separate EoS objects that are then used by phase objects, instead of the current paradigm in which an EoS is created for each phase. This change would make checking that the same EoS *and EoS options* are used by both phases easier for situations in which that's desirable, such as fluids that may be supercritical.
 2. Rethink phase equilibrium for phases with inherent reactions, especially during initialization.
-3. ..?
+3. Log fugacity, log saturation pressure, and log equilibrium constants should be the default.
+4. ..?
