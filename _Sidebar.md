@@ -6,7 +6,7 @@
 * [Update the Pyomo version](https://github.com/IDAES/idaes-pse/wiki/howto-update-pyomo)
 * [Install Pyomo from a local Git clone](https://github.com/IDAES/idaes-pse/wiki/howto-install-pyomo-local)
 * [Set up GitHub authentication with GCM](https://github.com/IDAES/idaes-pse/wiki/howto-github-auth)
-* [Handle warnings in pytest](https://github.com/IDAES/idaes-pse/wiki/howto%E2%80%90pytest%E2%80%90warnings)
+* [Handle warnings in pytest](https://github.com/IDAES/idaes-pse/wiki/howto-pytest-warnings)
 
 # Diagnostics
 * [Diagnostics Working Group](https://github.com/IDAES/idaes-pse/wiki/Diagnostics-Working-Group)
