@@ -58,6 +58,7 @@ def test_my_code():
 
 Examples in the IDAES codebase: https://github.com/search?q=repo%3AIDAES%2Fidaes-pse+pytest.mark.filterwarnings&type=code
 
-## Related
+## See also
 
+- https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 - https://github.com/IDAES/idaes-pse/labels/warnings
