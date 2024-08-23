@@ -2,7 +2,7 @@
 
 ## Background
 
-- Soon:tm:, the IDAES test suite will start enforcing a "no warnings" policy: unexpected warnings emitted while a test is running will cause the test to fail
+- Soon :tm:, the IDAES test suite will start enforcing a "no warnings" policy: unexpected warnings emitted while a test is running will cause the test to fail
 - If there are warnings that are expected to be raised/emitted (either by IDAES code or third-party code) during a test, that test must be modified to properly account for these _expected warnings_
 
 ## Guiding principles
