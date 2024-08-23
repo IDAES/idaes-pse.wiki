@@ -1,4 +1,4 @@
-# How to deal with warnings in pytest
+# How to handle warnings in pytest
 
 ## Background
 
